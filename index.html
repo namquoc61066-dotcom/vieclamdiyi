@@ -1,0 +1,1943 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DIYI - Tuyển Dụng Tập Đoàn DIYI | Cơ Hội Việc Làm & Tạo CV Online</title>
+  <!-- Logo nhỏ góc trên tab trình duyệt (Favicon) chữ DIYI nền #0D45D1 -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D45D1'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='Arial, sans-serif' font-weight='900' font-size='23' letter-spacing='-0.5'%3EDIYI%3C/text%3E%3C/svg%3E" />
+  <!-- Google Font Plus Jakarta Sans đồng bộ 100% phông chữ trang gốc -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serifCV: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            brandBlue: '#0066FF',
+            brandBlueDark: '#0052CC',
+            brandBlueLight: '#EFF6FF',
+            brandGold: '#F5B800',
+            brandGoldLight: '#FFFBEB',
+            diyiLogoBlue: '#0D45D1',
+          },
+          boxShadow: {
+            'soft': '0 10px 30px -5px rgba(0, 102, 255, 0.08)',
+            'card': '0 4px 20px -2px rgba(15, 23, 42, 0.06)',
+            'float': '0 12px 28px -4px rgba(0, 0, 0, 0.12)',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Đồng bộ phông chữ Plus Jakarta Sans trên toàn bộ trang web */
+    html, body, input, select, textarea, button, div, span, p, h1, h2, h3, h4, label, option, table, th, td, li, a {
+      font-family: 'Plus Jakarta Sans', sans-serif !important;
+    }
+    /* Giữ nguyên font icon Font Awesome */
+    .fa-solid, .fa-regular, .fa-brands, i[class^="fa-"], i[class*=" fa-"] {
+      font-family: "Font Awesome 6 Free", "Font Awesome 6 Brands" !important;
+    }
+    body {
+      background-color: #FFFFFF;
+      color: #0F172A;
+    }
+    /* Logo DIYI cố định mã màu #0D45D1, không viền vàng */
+    .diyi-fixed-logo {
+      background-color: #0D45D1 !important;
+      color: #FFFFFF !important;
+      border: none !important;
+    }
+    @keyframes pulse-ring {
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 102, 255, 0.6); }
+      70% { transform: scale(1); box-shadow: 0 0 0 12px rgba(0, 102, 255, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 102, 255, 0); }
+    }
+    .telegram-float-btn {
+      animation: pulse-ring 2.5s infinite;
+    }
+    .thin-scroll::-webkit-scrollbar { width: 6px; }
+    .thin-scroll::-webkit-scrollbar-track { background: #F1F5F9; border-radius: 9999px; }
+    .thin-scroll::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 9999px; }
+    .thin-scroll::-webkit-scrollbar-thumb:hover { background: #94A3B8; }
+
+    /* Định dạng chuẩn khổ giấy A4 khi xuất/in PDF */
+    @media print {
+      @page { size: A4 portrait; margin: 0; }
+      body * { visibility: hidden; }
+      #cv-a4-paper, #cv-a4-paper * { visibility: visible; }
+      #cv-a4-paper {
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 210mm;
+        min-height: 297mm;
+        margin: 0 !important;
+        padding: 14mm 15mm !important;
+        box-shadow: none !important;
+        border: none !important;
+        font-family: 'Plus Jakarta Sans', sans-serif !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brandBlue selection:text-white bg-[#F8FAFC]">
+
+  <!-- ==================== 1. HEADER / THANH ĐIỀU HƯỚNG CỐ ĐỊNH ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Logo DIYI nằm ngang với chữ HR NAM QUỐC -->
+      <a href="#trang-chu" onclick="switchView('home')" class="flex items-center gap-3 focus:outline-none">
+        <div class="diyi-fixed-logo flex items-center justify-center px-4 py-2.5 rounded-xl shadow-sm">
+          <span class="text-xl sm:text-2xl font-extrabold tracking-tight text-white leading-none">DIYI</span>
+        </div>
+        <span class="text-lg sm:text-xl font-extrabold text-slate-900 tracking-tight uppercase whitespace-nowrap">
+          HR NAM QUỐC
+        </span>
+      </a>
+
+      <!-- Menu điều hướng (Desktop) -->
+      <nav class="hidden md:flex items-center space-x-8">
+        <a href="#trang-chu" onclick="switchView('home')" id="nav-home" class="nav-link py-2 text-sm font-bold text-brandBlue border-b-2 border-brandBlue transition-colors">
+          Trang chủ
+        </a>
+        <a href="#tin-tuc" onclick="switchView('home')" class="nav-link py-2 text-sm font-semibold text-slate-600 hover:text-brandBlue border-b-2 border-transparent hover:border-brandBlue transition-colors">
+          Tin tức
+        </a>
+        <a href="#gioi-thieu" onclick="switchView('home')" class="nav-link py-2 text-sm font-semibold text-slate-600 hover:text-brandBlue border-b-2 border-transparent hover:border-brandBlue transition-colors">
+          Giới thiệu
+        </a>
+        <button onclick="openCVSectionOnly()" id="nav-cv" class="nav-link py-2 text-sm font-semibold text-slate-600 hover:text-brandBlue border-b-2 border-transparent hover:border-brandBlue transition-colors cursor-pointer">
+          Tạo CV
+        </button>
+      </nav>
+
+      <!-- Nút hành động -->
+      <div class="hidden md:flex items-center gap-4">
+        <a href="https://t.me/hrnamquoc" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-slate-700 hover:text-brandBlue transition-colors">
+          Liên hệ ngay
+        </a>
+        <a href="#viec-lam" onclick="switchView('home')" class="px-5 py-2.5 rounded-xl bg-brandBlue hover:bg-brandBlueDark text-white text-sm font-bold shadow-md shadow-blue-500/25 transition-all hover:-translate-y-0.5">
+          Xem việc làm
+        </a>
+      </div>
+
+      <!-- Nút mở Menu Mobile -->
+      <button id="mobile-menu-btn" class="md:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none">
+        <i class="fa-solid fa-bars text-xl"></i>
+      </button>
+    </div>
+
+    <!-- Menu Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+      <a href="#trang-chu" onclick="switchView('home'); toggleMobileMenu();" class="block px-4 py-2.5 rounded-xl bg-brandBlueLight text-brandBlue font-bold text-sm">Trang chủ</a>
+      <a href="#gioi-thieu" onclick="switchView('home'); toggleMobileMenu();" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-semibold text-sm">Giới thiệu</a>
+      <a href="#viec-lam" onclick="switchView('home'); toggleMobileMenu();" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-semibold text-sm">Việc làm</a>
+      <a href="#tin-tuc" onclick="switchView('home'); toggleMobileMenu();" class="block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-slate-50 font-semibold text-sm">Tin tức</a>
+      <button onclick="openCVSectionOnly(); toggleMobileMenu();" class="w-full text-left px-4 py-2.5 rounded-xl text-brandBlue bg-blue-50/70 font-bold text-sm">Tạo CV mới</button>
+    </div>
+  </header>
+
+  <!-- ==================== CHẾ ĐỘ XEM 1: TRANG CHỦ ==================== -->
+  <main id="home-view" class="bg-white">
+    
+    <!-- 1. HERO SECTION -->
+    <section id="trang-chu" class="relative overflow-hidden bg-gradient-to-b from-slate-50/70 via-white to-white pt-10 pb-16 lg:pt-16 lg:pb-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          <div class="lg:col-span-6 space-y-6">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brandBlueLight border border-blue-100 text-brandBlue text-xs sm:text-sm font-bold shadow-xs">
+              <span class="text-brandGold text-sm">★</span>
+              <span>Job ngon nhất tại Tập đoàn DIYI #1 Việt Nam</span>
+            </div>
+            <h1 class="text-4xl sm:text-5xl lg:text-[52px] font-extrabold text-slate-900 tracking-tight leading-[1.15]">
+              Mỗi bước đi <span class="text-brandBlue">tại Tập đoàn DIYI</span> là mỗi ý tưởng
+            </h1>
+            <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
+              Tập đoàn DIYI luôn chào đón những nhân tài cùng đồng hành trên hành trình phát triển. Khám phá hàng trăm vị trí tuyển dụng hấp dẫn với mức thu nhập cạnh tranh, môi trường làm việc chuyên nghiệp và nhiều cơ hội thăng tiến.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#viec-lam" class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-brandBlue hover:bg-brandBlueDark text-white font-bold text-sm sm:text-base shadow-lg shadow-blue-500/30 transition-all hover:-translate-y-0.5">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <span>Xem việc làm</span>
+              </a>
+              <a href="https://t.me/hrnamquoc" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-slate-800 border border-slate-200 font-bold text-sm sm:text-base shadow-sm transition-all hover:border-brandBlue">
+                <i class="fa-solid fa-phone-volume text-brandBlue"></i>
+                <span>Liên hệ ngay</span>
+              </a>
+            </div>
+            <div class="pt-6 grid grid-cols-3 gap-4 sm:gap-8 max-w-md border-t border-slate-100">
+              <div>
+                <div class="flex items-center gap-1.5 text-xl sm:text-2xl font-extrabold text-slate-900">
+                  <i class="fa-solid fa-briefcase text-brandBlue text-base"></i>
+                  <span>12+</span>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-500 font-medium mt-0.5">Việc làm</p>
+              </div>
+              <div>
+                <div class="flex items-center gap-1.5 text-xl sm:text-2xl font-extrabold text-slate-900">
+                  <i class="fa-solid fa-users text-brandGold text-base"></i>
+                  <span>12.000+</span>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-500 font-medium mt-0.5">Ứng viên</p>
+              </div>
+              <div>
+                <div class="flex items-center gap-1.5 text-xl sm:text-2xl font-extrabold text-slate-900">
+                  <i class="fa-solid fa-chart-line text-emerald-500 text-base"></i>
+                  <span>98%</span>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-500 font-medium mt-0.5">Thành công</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 relative">
+            <div class="relative rounded-3xl p-2 sm:p-3 bg-gradient-to-tr from-brandBlue via-blue-500 to-brandGold shadow-soft">
+              <div class="relative rounded-2xl overflow-hidden bg-slate-100 aspect-[4/3]">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=80" alt="Đội ngũ Tập đoàn DIYI làm việc" class="w-full h-full object-cover" />
+              </div>
+            </div>
+            <div class="absolute -top-4 right-2 sm:-right-5 bg-white rounded-2xl px-4 py-3 shadow-float border border-slate-100 flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-brandBlueLight text-brandBlue flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-layer-group text-lg"></i>
+              </div>
+              <div>
+                <p class="text-sm font-extrabold text-slate-900">12 vị trí</p>
+                <p class="text-xs font-medium text-slate-500">đang tuyển dụng</p>
+              </div>
+            </div>
+            <div class="absolute -bottom-5 left-2 sm:-left-6 bg-white rounded-2xl px-4 py-3.5 shadow-float border border-slate-100 flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-brandGoldLight text-brandGold flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-user-check text-lg"></i>
+              </div>
+              <div>
+                <p class="text-sm font-extrabold text-slate-900">+250 ứng viên</p>
+                <p class="text-xs font-medium text-slate-500">nhận việc tháng này</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. DANH SÁCH CÁC THƯƠNG HIỆU TRONG TẬP ĐOÀN -->
+    <section class="py-10 bg-slate-50/80 border-y border-slate-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <p class="text-[11px] sm:text-xs font-bold tracking-[0.2em] text-slate-400 uppercase mb-6">
+          DANH SÁCH CÁC THƯƠNG HIỆU TRONG TẬP ĐOÀN
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-8 sm:gap-16 text-xl sm:text-2xl font-extrabold tracking-wider">
+          <span class="text-slate-700 flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-[#0D45D1]"></span>TẬP ĐOÀN DIYI</span>
+          <span class="text-slate-700 flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-brandGold"></span>HR NAM QUỐC</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CƠ HỘI NGHỀ NGHIỆP - VỊ TRÍ ĐANG TUYỂN DỤNG -->
+    <section id="viec-lam" class="py-16 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <p class="text-xs font-extrabold tracking-widest text-brandBlue uppercase mb-2">CƠ HỘI NGHỀ NGHIỆP</p>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Vị trí đang tuyển dụng</h2>
+          </div>
+          <p class="text-sm font-semibold text-slate-500">
+            Việc làm đang tuyển tại <span class="text-slate-900 font-extrabold">TẬP ĐOÀN DIYI</span>
+          </p>
+        </div>
+
+        <!-- Lưới Thẻ Công Việc (8 thẻ đầu hiện sẵn, các thẻ bổ sung hiện khi bấm Xem thêm →) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5" id="jobs-grid">
+          
+          <!-- Job 1: SALE ONLINE 1 -->
+          <div onclick="openJobArticle('sale1')" 
+               class="group cursor-pointer bg-white rounded-2xl p-6 border border-slate-200/80 shadow-card hover:border-brandBlue hover:shadow-soft transition-all flex flex-col justify-between min-h-[175px]">
+            <div class="w-11 h-11 rounded-xl bg-brandBlueLight text-brandBlue flex items-center justify-center text-lg group-hover:bg-brandBlue group-hover:text-white transition-colors">
+              <i class="fa-solid fa-headphones"></i>
+            </div>
+            <div class="pt-5">
+              <h3 class="text-base font-extrabold text-slate-900 group-hover:text-brandBlue transition-colors uppercase">SALE ONLINE 1</h3>
+              <div class="mt-2 flex items-center justify-between text-xs font-semibold text-slate-500">
+                <span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-brandBlue font-bold">Toàn thời gian</span>
+                <span class="w-7 h-7 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 group-hover:border-brandBlue group-hover:text-brandBlue transition-colors">→</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Job 2: SALE ONLINE 2 -->
+          <div onclick="openJobArticle('sale2')" 
+               class="group cursor-pointer bg-white rounded-2xl p-6 border border-slate-200/80 shadow-card hover:border-brandBlue hover:shadow-soft transition-all flex flex-col justify-between min-h-[175px]">
+            <div class="w-11 h-11 rounded-xl bg-brandBlueLight text-brandBlue flex items-center justify-center text-lg group-hover:bg-brandBlue group-hover:text-white transition-colors">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <div class="pt-5">
+              <h3 class="text-base font-extrabold text-slate-900 group-hover:text-brandBlue transition-colors uppercase">SALE ONLINE 2</h3>
+              <div class="mt-2 flex items-center justify-between text-xs font-semibold text-slate-500">
+                <span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-brandBlue font-bold">Toàn thời gian</span>
+                <span class="w-7 h-7 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 group-hover:border-brandBlue group-hover:text-brandBlue transition-colors">→</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Job 3: CSKH -->
+          <div onclick="openJobArticle('cskh')" 
+               class="group cursor-pointer bg-white rounded-2xl p-6 border border-slate-200/80 shadow-card hover:border-brandBlue hover:shadow-soft transition-all flex flex-col justify-between min-h-[175px]">
+            <div class="w-11 h-11 rounded-xl bg-brandBlueLight text-brandBlue flex items-center justify-center text-lg group-hover:bg-brandBlue group-hover:text-white transition-colors">
+              <i class="fa-solid fa-headset"></i>
+            </div>
+            <div class="pt-5">
+              <h3 class="text-base font-extrabold text-slate-900 group-hover:text-brandBlue transition-colors uppercase">CSKH</h3>
+              <div class="mt-2 flex items-center justify-between text-xs font-semibold text-slate-500">
+                <span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-brandBlue font-bold">Toàn thời gian</span>
+                <span class="w-7 h-7 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 group-hover:border-brandBlue group-hover:text-brandBlue transition-colors">→</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Job 4: FK ONLINE -->
+          <div onclick="openJobArticle('fk')" 
+               class="group cursor-pointer bg-white rounded-2xl p-6 border border-slate-200/80 shadow-card hover:border-brandBlue hover:shadow-soft transition-all flex flex-col justify-between min-h-[175px]">
+            <div class="w-11 h-11 rounded-xl bg-brandBlueLight text-brandBlue flex items-center justify-center text-lg group-hover:bg-brandBlue group-hover:text-white transition-colors">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <div class="pt-5">
+              <h3 class="text-base font-extrabold text-slate-900 group-hover:text-brandBlue transition-colors uppercase">FK ONLINE</h3>
+              <div class="mt-2 flex items-center justify-between text-xs font-semibold text-slate-500">
+                <span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-brandBlue font-bold">Toàn thời gian</span>
+                <span class="w-7 h-7 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 group-hover:border-brandBlue group-hover:text-brandBlue transition-colors">→</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Job 5: MEDIA -->
+          <div onclick="openJobArticle('media')" 
+               class="group cursor-pointer bg-white rounded-2xl p-6 border border-slate-200/80 shadow-card hover:border-brandBlue hover:shadow-soft transition-all flex flex-col justify-between min-h-[175px]">
+            <div class="w-11 h-11 rounded-xl bg-brandBlueLight text-brandBlue flex items-center justify-center text-lg group-hover:bg-brandBlue group-hover:text-white transition-colors">
+              <i class="fa-solid fa-film"></i>
+            </div>
+            <div class="pt-5">
+              <h3 class="text-base font-extrabold text-slate-900 group-hover:text-brandBlue transition-colors uppercase">MEDIA</h3>
+              <div class="mt-2 flex items-center justify-between text-xs font-semibold text-slate-500">
+                <span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-brandBlue font-bold">Toàn thời gian</span>
+                <span class="w-7 h-7 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 group-hover:border-brandBlue group-hover:text-brandBlue transition-colors">→</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Job 6: HR TUYỂN DỤNG -->
+          <div onclick="openJobArticle('hr')" 
+               class="group cursor-pointer bg-white rounded-2xl p-6 border border-slate-200/80 shadow-card hover:border-brandBlue hover:shadow-soft transition-all flex flex-col justify-between min-h-[175px]">
+            <div class="w-11 h-11 rounded-xl bg-brandBlueLight text-brandBlue flex items-center justify-center text-lg group-hover:bg-brandBlue group-hover:text-white transition-colors">
+              <i class="fa-solid fa-user-plus"></i>
+            </div>
+            <div class="pt-5">
+              <h3 class="text-base font-extrabold text-slate-900 group-hover:text-brandBlue transition-colors uppercase">HR TUYỂN DỤNG</h3>
+              <div class="mt-2 flex items-center justify-between text-xs font-semibold text-slate-500">
+                <span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-brandBlue font-bold">Toàn thời gian</span>
+                <span class="w-7 h-7 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 group-hover:border-brandBlue group-hover:text-brandBlue transition-colors">→</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Job 7: ADS ONLINE -->
+          <div onclick="openJobArticle('ads')" 
+               class="group cursor-pointer bg-white rounded-2xl p-6 border border-slate-200/80 shadow-card hover:border-brandBlue hover:shadow-soft transition-all flex flex-col justify-between min-h-[175px]">
+            <div class="w-11 h-11 rounded-xl bg-brandBlueLight text-brandBlue flex items-center justify-center text-lg group-hover:bg-brandBlue group-hover:text-white transition-colors">
+              <i class="fa-solid fa-bullhorn"></i>
+            </div>
+            <div class="pt-5">
+              <h3 class="text-base font-extrabold text-slate-900 group-hover:text-brandBlue transition-colors uppercase">ADS ONLINE</h3>
+              <div class="mt-2 flex items-center justify-between text-xs font-semibold text-slate-500">
+                <span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-brandBlue font-bold">Toàn thời gian</span>
+                <span class="w-7 h-7 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 group-hover:border-brandBlue group-hover:text-brandBlue transition-colors">→</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Job 8: KẾ TOÁN - HÀNH CHÍNH -->
+          <div onclick="openJobArticle('accounting')" 
+               class="group cursor-pointer bg-white rounded-2xl p-6 border border-slate-200/80 shadow-card hover:border-brandBlue hover:shadow-soft transition-all flex flex-col justify-between min-h-[175px]">
+            <div class="w-11 h-11 rounded-xl bg-brandBlueLight text-brandBlue flex items-center justify-center text-lg group-hover:bg-brandBlue group-hover:text-white transition-colors">
+              <i class="fa-solid fa-calculator"></i>
+            </div>
+            <div class="pt-5">
+              <h3 class="text-base font-extrabold text-slate-900 group-hover:text-brandBlue transition-colors uppercase">KẾ TOÁN - HÀNH CHÍNH</h3>
+              <div class="mt-2 flex items-center justify-between text-xs font-semibold text-slate-500">
+                <span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-brandBlue font-bold">Toàn thời gian</span>
+                <span class="w-7 h-7 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 group-hover:border-brandBlue group-hover:text-brandBlue transition-colors">→</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Job 9 (Mở rộng khi bấm Xem thêm) -->
+          <div onclick="openJobArticle('sale1')" 
+               class="extra-job hidden group cursor-pointer bg-white rounded-2xl p-6 border border-slate-200/80 shadow-card hover:border-brandBlue hover:shadow-soft transition-all flex flex-col justify-between min-h-[175px]">
+            <div class="w-11 h-11 rounded-xl bg-brandBlueLight text-brandBlue flex items-center justify-center text-lg group-hover:bg-brandBlue group-hover:text-white transition-colors">
+              <i class="fa-solid fa-comments"></i>
+            </div>
+            <div class="pt-5">
+              <h3 class="text-base font-extrabold text-slate-900 group-hover:text-brandBlue transition-colors uppercase">CHUYÊN VIÊN TƯ VẤN KHÁCH HÀNG</h3>
+              <div class="mt-2 flex items-center justify-between text-xs font-semibold text-slate-500">
+                <span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-brandBlue font-bold">Toàn thời gian</span>
+                <span class="w-7 h-7 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 group-hover:border-brandBlue group-hover:text-brandBlue transition-colors">→</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Job 10 (Mở rộng khi bấm Xem thêm) -->
+          <div onclick="openJobArticle('ads')" 
+               class="extra-job hidden group cursor-pointer bg-white rounded-2xl p-6 border border-slate-200/80 shadow-card hover:border-brandBlue hover:shadow-soft transition-all flex flex-col justify-between min-h-[175px]">
+            <div class="w-11 h-11 rounded-xl bg-brandBlueLight text-brandBlue flex items-center justify-center text-lg group-hover:bg-brandBlue group-hover:text-white transition-colors">
+              <i class="fa-solid fa-sliders"></i>
+            </div>
+            <div class="pt-5">
+              <h3 class="text-base font-extrabold text-slate-900 group-hover:text-brandBlue transition-colors uppercase">TRỢ LÝ ADS ONLINE</h3>
+              <div class="mt-2 flex items-center justify-between text-xs font-semibold text-slate-500">
+                <span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-brandBlue font-bold">Toàn thời gian</span>
+                <span class="w-7 h-7 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 group-hover:border-brandBlue group-hover:text-brandBlue transition-colors">→</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Job 11 (Mở rộng khi bấm Xem thêm) -->
+          <div onclick="openJobArticle('media')" 
+               class="extra-job hidden group cursor-pointer bg-white rounded-2xl p-6 border border-slate-200/80 shadow-card hover:border-brandBlue hover:shadow-soft transition-all flex flex-col justify-between min-h-[175px]">
+            <div class="w-11 h-11 rounded-xl bg-brandBlueLight text-brandBlue flex items-center justify-center text-lg group-hover:bg-brandBlue group-hover:text-white transition-colors">
+              <i class="fa-solid fa-video"></i>
+            </div>
+            <div class="pt-5">
+              <h3 class="text-base font-extrabold text-slate-900 group-hover:text-brandBlue transition-colors uppercase">CONTENT CREATOR / TIKTOK</h3>
+              <div class="mt-2 flex items-center justify-between text-xs font-semibold text-slate-500">
+                <span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-brandBlue font-bold">Toàn thời gian</span>
+                <span class="w-7 h-7 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 group-hover:border-brandBlue group-hover:text-brandBlue transition-colors">→</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Job 12 (Mở rộng khi bấm Xem thêm) -->
+          <div onclick="openJobArticle('hr')" 
+               class="extra-job hidden group cursor-pointer bg-white rounded-2xl p-6 border border-slate-200/80 shadow-card hover:border-brandBlue hover:shadow-soft transition-all flex flex-col justify-between min-h-[175px]">
+            <div class="w-11 h-11 rounded-xl bg-brandBlueLight text-brandBlue flex items-center justify-center text-lg group-hover:bg-brandBlue group-hover:text-white transition-colors">
+              <i class="fa-solid fa-users-gear"></i>
+            </div>
+            <div class="pt-5">
+              <h3 class="text-base font-extrabold text-slate-900 group-hover:text-brandBlue transition-colors uppercase">CHUYÊN VIÊN SOURCING HR</h3>
+              <div class="mt-2 flex items-center justify-between text-xs font-semibold text-slate-500">
+                <span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-brandBlue font-bold">Toàn thời gian</span>
+                <span class="w-7 h-7 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 group-hover:border-brandBlue group-hover:text-brandBlue transition-colors">→</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Nút Xem thêm → giống hệt ảnh chụp của bạn -->
+        <div class="mt-10 text-center">
+          <button id="toggle-more-jobs-btn" onclick="toggleExtraJobs()" class="inline-flex items-center gap-2 px-7 py-3 rounded-xl bg-white hover:bg-blue-50 text-brandBlue border border-slate-300 hover:border-brandBlue font-extrabold text-sm shadow-2xs transition-colors cursor-pointer">
+            <span id="toggle-more-jobs-text">Xem thêm</span>
+            <span id="toggle-more-jobs-arrow">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. VÌ SAO CHỌN TẬP ĐOÀN DIYI -->
+    <section id="gioi-thieu" class="py-16 lg:py-24 bg-slate-50/80 border-t border-slate-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <p class="text-xs font-extrabold tracking-widest text-brandBlue uppercase mb-2">Vì sao chọn Tập đoàn DIYI</p>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Nơi tài năng được phát triển</h2>
+          <p class="text-sm sm:text-base text-slate-600 mt-3 leading-relaxed">
+            Môi trường trẻ, chuyên nghiệp, chính sách rõ ràng và lộ trình thăng tiến dành cho những người muốn bứt phá.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/70 shadow-card">
+            <div class="w-11 h-11 rounded-xl bg-brandBlueLight text-brandBlue flex items-center justify-center text-lg font-bold mb-5">
+              <i class="fa-solid fa-arrow-trend-up"></i>
+            </div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">Lộ trình thăng tiến</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Đánh giá minh bạch, cơ hội lên vị trí quản lý và đào tạo kỹ năng định kỳ.
+            </p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/70 shadow-card">
+            <div class="w-11 h-11 rounded-xl bg-brandGoldLight text-brandGold flex items-center justify-center text-lg font-bold mb-5">
+              <i class="fa-solid fa-bullseye"></i>
+            </div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">Thu nhập cạnh tranh</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Lương thưởng hấp dẫn, phúc lợi đầy đủ và ghi nhận xứng đáng theo hiệu quả.
+            </p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/70 shadow-card">
+            <div class="w-11 h-11 rounded-xl bg-brandBlueLight text-brandBlue flex items-center justify-center text-lg font-bold mb-5">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">Văn hóa năng động</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Không gian làm việc hiện đại, đồng đội hỗ trợ và nhiều hoạt động gắn kết.
+            </p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/70 shadow-card">
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-lg font-bold mb-5">
+              <i class="fa-solid fa-check"></i>
+            </div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">Phúc lợi rõ ràng</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Chính sách minh bạch, hỗ trợ tận tâm và quyền lợi được đảm bảo trong suốt quá trình làm việc.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. TIN TỨC & QUY TRÌNH NHẬN VIỆC -->
+    <section id="tin-tuc" class="py-16 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <p class="text-xs font-extrabold tracking-widest text-brandBlue uppercase mb-2">TIN TỨC &amp; HƯỚNG DẪN</p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Quy trình nhận việc siêu tốc trong 24H</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100">
+            <div class="w-10 h-10 rounded-xl bg-brandBlue text-white font-extrabold flex items-center justify-center mb-4">01</div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">Xem JD &amp; Tạo CV Online</h3>
+            <p class="text-sm text-slate-600">Chọn vị trí ứng tuyển để xem chi tiết chế độ lương thưởng, sau đó điền thông tin và tải xuống file PDF khổ A4.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100">
+            <div class="w-10 h-10 rounded-xl bg-brandGold text-slate-900 font-extrabold flex items-center justify-center mb-4">02</div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">Gửi CV qua Telegram / Gmail</h3>
+            <p class="text-sm text-slate-600">Gửi bản CV vừa tạo cho HR qua Telegram <strong>@hrnamquoc</strong> hoặc Gmail <strong>namquoc61066@gmail.com</strong>.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100">
+            <div class="w-10 h-10 rounded-xl bg-emerald-500 text-white font-extrabold flex items-center justify-center mb-4">03</div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">Nhận Offer &amp; Đào tạo</h3>
+            <p class="text-sm text-slate-600">Nhận thư mời làm việc ngay trong ngày, tham gia đào tạo online và bắt đầu công việc ngay.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CTA BANNER CUỐI TRANG CHỦ -->
+    <section class="py-12 px-4 sm:px-6 lg:px-8 bg-white">
+      <div class="max-w-7xl mx-auto rounded-3xl bg-gradient-to-r from-[#0D45D1] to-brandBlue px-6 py-12 sm:px-12 sm:py-14 text-center text-white shadow-soft">
+        <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight">
+          Sẵn sàng gia nhập đội ngũ Tập đoàn DIYI?
+        </h2>
+        <p class="text-sm sm:text-base text-blue-100 mt-3 max-w-xl mx-auto">
+          Gửi hồ sơ ngay hôm nay để được bộ phận tuyển dụng tư vấn vị trí phù hợp.
+        </p>
+        <div class="mt-7">
+          <button onclick="openCVSectionOnly()" class="px-8 py-3.5 rounded-xl bg-white hover:bg-brandGold text-brandBlue hover:text-slate-900 font-extrabold text-sm sm:text-base shadow-md transition-all cursor-pointer uppercase tracking-wide">
+            TẠO CV ỨNG TUYỂN
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== CHẾ ĐỘ XEM 2: TRANG CHI TIẾT CHẾ ĐỘ JD + TẠO CV ==================== -->
+  <section id="job-detail-view" class="hidden min-h-screen bg-[#F5F7FA] pb-16">
+    
+    <!-- Phần nội dung bài viết JD chi tiết (Nền gradient xanh nhạt giống ảnh chụp gốc) -->
+    <div id="jd-article-wrapper" class="bg-white border-b border-slate-200/80 pb-14">
+      
+      <!-- Khối Header của bài JD -->
+      <div class="bg-gradient-to-b from-[#E8F1FD] via-[#F3F8FF] to-white pt-8 pb-10 border-b border-slate-200/70">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+          <div class="mb-6">
+            <button onclick="switchView('home')" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/90 hover:bg-white text-slate-700 hover:text-brandBlue border border-slate-200/80 text-xs font-extrabold shadow-2xs transition-colors cursor-pointer">
+              <i class="fa-solid fa-arrow-left"></i>
+              <span>Quay lại danh sách việc làm</span>
+            </button>
+          </div>
+
+          <div class="space-y-4">
+            <div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white border border-blue-100 text-brandBlue text-xs font-extrabold uppercase tracking-wider shadow-2xs">
+              <span>✦</span>
+              <span>TẬP ĐOÀN DIYI TUYỂN DỤNG</span>
+            </div>
+            <h1 id="jd-title" class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight uppercase">
+              SALE ONLINE 1
+            </h1>
+            <p id="jd-intro" class="text-sm sm:text-base text-slate-600 leading-relaxed max-w-3xl"></p>
+
+            <div id="jd-badges" class="pt-2 flex flex-wrap gap-2.5 text-xs font-bold"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Thân bài JD -->
+      <div class="max-w-4xl mx-auto px-4 sm:px-6">
+        <div id="jd-body-content" class="py-8 space-y-8 text-sm sm:text-[15px] text-slate-700 leading-relaxed"></div>
+
+        <div class="mt-4 p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-[#0D45D1] to-brandBlue text-white flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 shadow-soft">
+          <div class="space-y-1.5">
+            <h3 id="jd-cta-title" class="text-xl sm:text-2xl font-extrabold uppercase">Ứng tuyển</h3>
+            <p class="text-xs sm:text-sm text-blue-100">
+              Tạo CV trực tuyến bên dưới và liên hệ HR <strong>HR NAM QUỐC (@hrnamquoc)</strong> để được hướng dẫn nhận việc.
+            </p>
+          </div>
+          <a href="#cv-builder-anchor" class="px-6 py-3.5 rounded-xl bg-white hover:bg-brandGold text-brandBlue hover:text-slate-900 font-extrabold text-xs sm:text-sm uppercase tracking-wide shrink-0 shadow-md transition-colors">
+            Tạo CV ứng tuyển
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ==================== CÔNG CỤ TẠO CV TÍCH HỢP NGAY BÊN DƯỚI ==================== -->
+    <div id="cv-builder-anchor" class="pt-4">
+      <div class="bg-white border-b border-slate-200/70 py-8 sm:py-10 px-4 text-center">
+        <div class="max-w-3xl mx-auto space-y-2.5">
+          <p class="text-[11px] sm:text-xs font-extrabold text-[#0066FF] uppercase tracking-widest">
+            CÔNG CỤ ỨNG VIÊN TẬP ĐOÀN DIYI BY @HRNAMQUOC
+          </p>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+            Tạo CV xin việc trực tuyến
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-500 font-normal leading-relaxed max-w-xl mx-auto">
+            Điền thông tin, tải ảnh chân dung và xem CV cập nhật tức thì. Sau đó bạn có thể xem trước hoặc tải xuống file PDF khổ A4.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-[1380px] mx-auto px-4 sm:px-6 pt-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          
+          <!-- CỘT TRÁI: BẢNG NHẬP THÔNG TIN ỨNG VIÊN -->
+          <div class="lg:col-span-4 bg-white rounded-2xl border border-slate-200/90 shadow-xs flex flex-col lg:max-h-[calc(100vh-120px)] lg:sticky lg:top-24 overflow-hidden">
+            
+            <div id="left-form-scroll" class="p-5 overflow-y-auto thin-scroll space-y-5 flex-1">
+              
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="text-lg font-extrabold text-slate-900">Thông tin ứng viên</h3>
+                <a href="https://t.me/hrnamquoc" target="_blank" class="px-2.5 py-1 rounded-full bg-slate-100 hover:bg-blue-50 text-slate-600 hover:text-brandBlue text-[11px] font-bold transition-colors">
+                  HỖ TRỢ @hrnamquoc
+                </a>
+              </div>
+
+              <!-- Nhóm 1: Ảnh và thông tin cá nhân -->
+              <div class="space-y-3.5">
+                <div class="pb-1.5 border-b border-slate-100">
+                  <span class="text-[11px] font-extrabold text-brandBlue uppercase tracking-wider">ẢNH VÀ THÔNG TIN CÁ NHÂN</span>
+                </div>
+
+                <label class="block cursor-pointer rounded-xl border border-dashed border-slate-300 hover:border-brandBlue bg-slate-50/70 hover:bg-blue-50/30 p-5 text-center transition-colors">
+                  <div class="w-16 h-20 mx-auto mb-2.5 rounded-lg bg-slate-200/80 flex items-center justify-center overflow-hidden border border-slate-300/60">
+                    <img id="thumb-avatar-img" src="" alt="" class="hidden w-full h-full object-cover" />
+                    <i id="thumb-avatar-icon" class="fa-solid fa-user text-3xl text-slate-400"></i>
+                  </div>
+                  <p class="text-xs font-extrabold text-slate-800">Chọn ảnh chân dung</p>
+                  <p class="text-[10px] text-slate-400 mt-0.5">PNG/JPG, ảnh dọc rõ khuôn mặt</p>
+                  <input type="file" id="f-photo" accept="image/*" onchange="handleAvatarUpload(event)" class="hidden" />
+                </label>
+
+                <div>
+                  <label class="block text-xs font-bold text-slate-800 mb-1">Họ và tên <span class="text-red-500">*</span></label>
+                  <input type="text" id="f-name" oninput="updateCV()" placeholder="Nguyễn Văn A" class="w-full px-3.5 py-2 rounded-lg border border-slate-200 text-xs sm:text-sm font-bold placeholder:font-normal text-slate-900 focus:border-brandBlue outline-none" />
+                </div>
+
+                <div>
+                  <label class="block text-xs font-bold text-slate-800 mb-1">Nhân sự</label>
+                  <input type="text" id="f-hr" oninput="updateCV()" value="BHE NAMQUOC" class="w-full px-3.5 py-2 rounded-lg border border-slate-200 text-xs sm:text-sm font-bold text-slate-900 focus:border-brandBlue outline-none" />
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                  <div>
+                    <label class="block text-xs font-bold text-slate-800 mb-1">Ngày sinh</label>
+                    <input type="text" id="f-dob" oninput="updateCV()" placeholder="Ngày/Tháng/Năm" class="w-full px-3 py-2 rounded-lg border border-slate-200 text-xs sm:text-sm font-bold placeholder:font-normal text-slate-900 focus:border-brandBlue outline-none" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-slate-800 mb-1">Giới tính</label>
+                    <select id="f-gender" onchange="updateCV()" class="w-full px-3 py-2 rounded-lg border border-slate-200 text-xs sm:text-sm font-bold text-slate-900 bg-white focus:border-brandBlue outline-none">
+                      <option value="-">Chọn giới tính</option>
+                      <option value="Nam">Nam</option>
+                      <option value="Nữ">Nữ</option>
+                      <option value="Khác">Khác</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-bold text-slate-800 mb-1">Dân tộc</label>
+                  <input list="ethnic-list" id="f-ethnic" oninput="updateCV()" value="Kinh" placeholder="Chọn hoặc gõ tên dân tộc..." class="w-full px-3.5 py-2 rounded-lg border border-slate-200 text-xs sm:text-sm font-bold placeholder:font-normal text-slate-900 bg-white focus:border-brandBlue outline-none" />
+                  <datalist id="ethnic-list">
+                    <option value="Kinh"><option value="Tày"><option value="Thái"><option value="Mường"><option value="Khmer"><option value="Hoa"><option value="Nùng"><option value="H'Mông"><option value="Dao"><option value="Gia Rai"><option value="Ê Đê"><option value="Ba Na"><option value="Xơ Đăng"><option value="Sán Chay"><option value="Cơ Ho"><option value="Chăm"><option value="Sán Dìu"><option value="Hrê"><option value="Ra Glai"><option value="Mnông"><option value="Thổ"><option value="Stiêng"><option value="Khơ Mú"><option value="Bru - Vân Kiều"><option value="Cơ Tu"><option value="Giáy"><option value="Tà Ôi"><option value="Mạ"><option value="Co"><option value="Chơ Ro"><option value="Xinh Mun"><option value="Hà Nhì"><option value="Chu Ru"><option value="Lào"><option value="La Chí"><option value="La Ha"><option value="Phù Lá"><option value="La Hủ"><option value="Lự"><option value="Lô Lô"><option value="Chứt"><option value="Mảng"><option value="Pà Thẻn"><option value="Cơ Lao"><option value="Cống"><option value="Bố Y"><option value="Si La"><option value="Pu Péo"><option value="Brâu"><option value="Ơ Đu"><option value="Rơ Măm"><option value="Ngái">
+                  </datalist>
+                  <p class="text-[10px] text-slate-400 mt-1">Bấm vào ô hoặc gõ tên để tìm trong 54 dân tộc Việt Nam</p>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-bold text-slate-800 mb-1">Địa chỉ</label>
+                  <input type="text" id="f-address" oninput="updateCV()" placeholder="Ví dụ: Quận 9 - TP HỒ CHÍ MINH, Đống Đa - HÀ NỘI" class="w-full px-3.5 py-2 rounded-lg border border-slate-200 text-xs sm:text-sm font-bold placeholder:font-normal text-slate-900 focus:border-brandBlue outline-none" />
+                  <p class="text-[10px] text-slate-400 mt-1">Cần nhập đủ 2 phần thông tin địa chỉ: Quận/Huyện - Tỉnh/Thành phố</p>
+                </div>
+              </div>
+
+              <!-- Nhóm 2: Học vấn -->
+              <div class="space-y-3">
+                <div class="pb-1.5 border-b border-slate-100">
+                  <span class="text-[11px] font-extrabold text-brandBlue uppercase tracking-wider">HỌC VẤN</span>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                  <div>
+                    <label class="block text-xs font-bold text-slate-800 mb-1">Trình độ</label>
+                    <input type="text" id="f-edu-level" oninput="updateCV()" placeholder="Ví dụ: 9/12, 12/12, Trung cấp..." class="w-full px-3 py-2 rounded-lg border border-slate-200 text-xs font-bold placeholder:font-normal text-slate-900 focus:border-brandBlue outline-none" />
+                    <p class="text-[10px] text-slate-400 mt-1">Nhập trình độ học vấn thực tế của ứng viên</p>
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-slate-800 mb-1">Trường</label>
+                    <input type="text" id="f-edu-school" oninput="updateCV()" placeholder="Tên trường" class="w-full px-3 py-2 rounded-lg border border-slate-200 text-xs font-bold placeholder:font-normal text-slate-900 focus:border-brandBlue outline-none" />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Nhóm 3: Tin học văn phòng -->
+              <div class="space-y-3">
+                <div class="pb-1.5 border-b border-slate-100">
+                  <span class="text-[11px] font-extrabold text-brandBlue uppercase tracking-wider">TIN HỌC VĂN PHÒNG</span>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                  <div>
+                    <label class="block text-xs font-bold text-slate-800 mb-1">Word</label>
+                    <select id="f-word" onchange="updateCV()" class="w-full px-3 py-2 rounded-lg border border-slate-200 text-xs font-bold text-slate-900 bg-white focus:border-brandBlue outline-none">
+                      <option value="Kém">Kém</option>
+                      <option value="Trung Bình" selected>Trung Bình</option>
+                      <option value="Khá">Khá</option>
+                      <option value="Tốt">Tốt</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-slate-800 mb-1">Excel</label>
+                    <select id="f-excel" onchange="updateCV()" class="w-full px-3 py-2 rounded-lg border border-slate-200 text-xs font-bold text-slate-900 bg-white focus:border-brandBlue outline-none">
+                      <option value="Kém">Kém</option>
+                      <option value="Trung Bình" selected>Trung Bình</option>
+                      <option value="Khá">Khá</option>
+                      <option value="Tốt">Tốt</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Nhóm 4: KINH NGHIỆM LÀM VIỆC 1 -->
+              <div class="space-y-3">
+                <div class="pb-1.5 border-b border-slate-100">
+                  <span class="text-[11px] font-extrabold text-brandBlue uppercase tracking-wider">KINH NGHIỆM LÀM VIỆC 1</span>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-800 mb-1">Thời gian</label>
+                  <input type="text" id="f-exp1-time" oninput="updateCV()" placeholder="01/2024 - 06/2025" class="w-full px-3.5 py-2 rounded-lg border border-slate-200 text-xs sm:text-sm font-bold placeholder:font-normal text-slate-900 focus:border-brandBlue outline-none" />
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                  <div>
+                    <label class="block text-xs font-bold text-slate-800 mb-1">Công ty</label>
+                    <input type="text" id="f-exp1-comp" oninput="updateCV()" placeholder="" class="w-full px-3 py-2 rounded-lg border border-slate-200 text-xs sm:text-sm font-bold text-slate-900 focus:border-brandBlue outline-none" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-slate-800 mb-1">Vị trí</label>
+                    <input type="text" id="f-exp1-role" oninput="updateCV()" placeholder="" class="w-full px-3 py-2 rounded-lg border border-slate-200 text-xs sm:text-sm font-bold text-slate-900 focus:border-brandBlue outline-none" />
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-800 mb-1">Mô tả công việc</label>
+                  <textarea id="f-exp1-desc" oninput="updateCV()" rows="3" placeholder="Mô tả ngắn gọn công việc và thành tích" class="w-full px-3.5 py-2 rounded-lg border border-slate-200 text-xs sm:text-sm font-bold placeholder:font-normal text-slate-900 focus:border-brandBlue outline-none"></textarea>
+                </div>
+              </div>
+
+              <!-- Nhóm 5: KINH NGHIỆM LÀM VIỆC 2 -->
+              <div class="space-y-3">
+                <div class="pb-1.5 border-b border-slate-100">
+                  <span class="text-[11px] font-extrabold text-brandBlue uppercase tracking-wider">KINH NGHIỆM LÀM VIỆC 2</span>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-800 mb-1">Thời gian</label>
+                  <input type="text" id="f-exp2-time" oninput="updateCV()" placeholder="01/2022 - 12/2023" class="w-full px-3.5 py-2 rounded-lg border border-slate-200 text-xs sm:text-sm font-bold placeholder:font-normal text-slate-900 focus:border-brandBlue outline-none" />
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                  <div>
+                    <label class="block text-xs font-bold text-slate-800 mb-1">Công ty</label>
+                    <input type="text" id="f-exp2-comp" oninput="updateCV()" placeholder="" class="w-full px-3 py-2 rounded-lg border border-slate-200 text-xs sm:text-sm font-bold text-slate-900 focus:border-brandBlue outline-none" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-slate-800 mb-1">Vị trí</label>
+                    <input type="text" id="f-exp2-role" oninput="updateCV()" placeholder="" class="w-full px-3 py-2 rounded-lg border border-slate-200 text-xs sm:text-sm font-bold text-slate-900 focus:border-brandBlue outline-none" />
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-800 mb-1">Mô tả công việc</label>
+                  <textarea id="f-exp2-desc" oninput="updateCV()" rows="3" placeholder="" class="w-full px-3.5 py-2 rounded-lg border border-slate-200 text-xs sm:text-sm font-bold placeholder:font-normal text-slate-900 focus:border-brandBlue outline-none"></textarea>
+                </div>
+              </div>
+
+              <!-- Nhóm 6: Mục tiêu nghề nghiệp -->
+              <div class="space-y-2.5">
+                <div class="pb-1.5 border-b border-slate-100">
+                  <span class="text-[11px] font-extrabold text-brandBlue uppercase tracking-wider">MỤC TIÊU NGHỀ NGHIỆP</span>
+                </div>
+                <textarea id="f-goal" oninput="updateCV()" rows="4" class="w-full px-3 py-2 rounded-lg border border-slate-200 text-xs font-bold text-slate-900 leading-relaxed focus:border-brandBlue outline-none">- Mong muốn làm trong môi trường chuyên nghiệp và bình đẳng.
+- Hoàn thành công việc và chỉ tiêu của công ty.
+- Muốn gắn bó lâu dài với công ty.
+- Có thu nhập ổn định.</textarea>
+              </div>
+
+            </div>
+
+            <!-- Chân cột trái -->
+            <div class="p-4 bg-white border-t border-slate-200/80 space-y-2.5 shrink-0">
+              <div class="grid grid-cols-2 gap-3">
+                <button type="button" onclick="openPDFPreviewModal()" class="py-2.5 px-4 rounded-xl bg-white hover:bg-slate-50 text-brandBlue border border-slate-200 font-bold text-xs sm:text-sm transition-colors cursor-pointer">
+                  Xem trước PDF
+                </button>
+                <button type="button" onclick="window.print()" class="py-2.5 px-4 rounded-xl bg-brandBlue hover:bg-brandBlueDark text-white font-bold text-xs sm:text-sm shadow-sm transition-colors cursor-pointer">
+                  Tải PDF
+                </button>
+              </div>
+              <button type="button" onclick="resetAllCV()" class="w-full py-2 px-4 rounded-xl bg-white hover:bg-slate-50 text-slate-600 hover:text-red-600 border border-slate-200 font-bold text-xs transition-colors cursor-pointer">
+                Xóa toàn bộ thông tin
+              </button>
+            </div>
+          </div>
+
+          <!-- CỘT PHẢI: BẢN XEM TRƯỚC CV KHỔ A4 -->
+          <div class="lg:col-span-8 bg-white rounded-2xl border border-slate-200/90 shadow-xs overflow-hidden">
+            
+            <div class="px-5 py-3.5 bg-white border-b border-slate-100 flex items-center justify-between">
+              <span class="text-xs sm:text-sm font-extrabold text-slate-800">Bản xem trước CV</span>
+              <span class="text-[11px] sm:text-xs text-slate-400 font-medium">Khổ A4 dọc • nội dung cập nhật tự động</span>
+            </div>
+
+            <div class="p-4 sm:p-8 bg-[#E8EEF5] flex justify-center overflow-x-auto">
+              
+              <div id="cv-a4-paper" class="bg-white w-full max-w-[760px] min-h-[1040px] p-7 sm:p-11 shadow-lg text-slate-900">
+                
+                <div class="grid grid-cols-12 gap-7 items-start">
+                  
+                  <!-- CỘT TRÁI TRONG TỜ A4 -->
+                  <div class="col-span-12 sm:col-span-5 space-y-4">
+                    
+                    <div class="w-full aspect-[3/3.6] bg-[#E5EBF2] border border-slate-300/80 flex items-center justify-center overflow-hidden">
+                      <img id="cv-photo-out" src="" alt="Ảnh chân dung" class="hidden w-full h-full object-cover" />
+                      <i id="cv-photo-placeholder" class="fa-solid fa-user text-8xl text-[#BCC7D4]"></i>
+                    </div>
+
+                    <div class="w-full py-2.5 px-3 rounded-lg bg-[#A9C2DF] border border-[#5D87B8] text-center shadow-2xs">
+                      <p id="out-hr" class="text-xs sm:text-[13px] font-bold text-slate-900 uppercase tracking-wide">
+                        NHÂN SỰ : BHE NAMQUOC
+                      </p>
+                    </div>
+
+                    <div class="w-full py-2 px-3 bg-white border border-[#2B6CB0] text-center">
+                      <p class="text-xs sm:text-[13px] font-bold text-slate-900 uppercase tracking-wider">
+                        THÔNG TIN ỨNG VIÊN
+                      </p>
+                    </div>
+
+                    <div class="space-y-2.5 text-[12px] leading-snug pt-1">
+                      <div class="grid grid-cols-12">
+                        <span class="col-span-5 font-bold uppercase text-slate-900">HỌ VÀ TÊN:</span>
+                        <span id="out-name" class="col-span-7 font-bold text-slate-900">-</span>
+                      </div>
+                      <div class="grid grid-cols-12">
+                        <span class="col-span-5 font-bold uppercase text-slate-900">NGÀY SINH:</span>
+                        <span id="out-dob" class="col-span-7 font-bold text-slate-900">-</span>
+                      </div>
+                      <div class="grid grid-cols-12">
+                        <span class="col-span-5 font-bold uppercase text-slate-900">GIỚI TÍNH:</span>
+                        <span id="out-gender" class="col-span-7 font-bold text-slate-900">-</span>
+                      </div>
+                      <div class="grid grid-cols-12">
+                        <span class="col-span-5 font-bold uppercase text-slate-900">QUỐC TỊCH:</span>
+                        <span class="col-span-7 font-bold text-slate-900">VIỆT NAM</span>
+                      </div>
+                      <div class="grid grid-cols-12">
+                        <span class="col-span-5 font-bold uppercase text-slate-900">DÂN TỘC:</span>
+                        <span id="out-ethnic" class="col-span-7 font-bold text-slate-900">Kinh</span>
+                      </div>
+                      <div class="grid grid-cols-12">
+                        <span class="col-span-5 font-bold uppercase text-slate-900">ĐỊA CHỈ:</span>
+                        <span id="out-address" class="col-span-7 font-bold text-slate-900">-</span>
+                      </div>
+                    </div>
+
+                    <div class="pt-6">
+                      <h4 class="text-center text-xs sm:text-[13px] font-bold uppercase text-slate-900 tracking-wide mb-3">
+                        TIN HỌC VĂN PHÒNG
+                      </h4>
+                      <div class="space-y-2.5 text-[12px]">
+                        <div class="flex items-center justify-between pb-1 border-b border-[#2B6CB0]">
+                          <span class="font-bold uppercase text-slate-900">WORD :</span>
+                          <span id="out-word" class="font-bold text-slate-900">Trung Bình</span>
+                        </div>
+                        <div class="flex items-center justify-between pb-1 border-b border-[#2B6CB0]">
+                          <span class="font-bold uppercase text-slate-900">EXCEL :</span>
+                          <span id="out-excel" class="font-bold text-slate-900">Trung Bình</span>
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+
+                  <!-- CỘT PHẢI TRONG TỜ A4 -->
+                  <div class="col-span-12 sm:col-span-7 space-y-6 pt-2">
+                    
+                    <div>
+                      <div class="flex items-center gap-2 pb-1.5 border-b border-[#2B6CB0] mb-3">
+                        <span class="w-5 h-5 rounded-full bg-[#334155] text-white inline-flex items-center justify-center text-[10px]">
+                          <i class="fa-solid fa-pen"></i>
+                        </span>
+                        <h3 class="text-sm sm:text-[15px] font-bold uppercase text-[#334155] tracking-wide">
+                          MỤC TIÊU NGHỀ NGHIỆP
+                        </h3>
+                      </div>
+                      <div class="p-4 bg-gradient-to-b from-[#9EC0E6] to-[#6B9ED4] text-slate-900 text-[12px] font-bold leading-relaxed whitespace-pre-line shadow-2xs" id="out-goal">- Mong muốn làm trong môi trường chuyên nghiệp và bình đẳng.
+- Hoàn thành công việc và chỉ tiêu của công ty.
+- Muốn gắn bó lâu dài với công ty.
+- Có thu nhập ổn định.</div>
+                    </div>
+
+                    <div>
+                      <div class="flex items-center gap-2 pb-1.5 border-b border-[#2B6CB0] mb-2.5">
+                        <span class="w-5 h-5 rounded-full bg-[#334155] text-white inline-flex items-center justify-center text-[10px]">
+                          <i class="fa-solid fa-graduation-cap"></i>
+                        </span>
+                        <h3 class="text-sm sm:text-[15px] font-bold uppercase text-[#334155] tracking-wide">
+                          HỌC VẤN:
+                        </h3>
+                      </div>
+                      <div class="space-y-1.5 text-[12px] pl-1">
+                        <div class="grid grid-cols-12">
+                          <span class="col-span-4 font-bold uppercase text-slate-900">TRÌNH ĐỘ :</span>
+                          <span id="out-edu-level" class="col-span-8 font-bold text-slate-900">-</span>
+                        </div>
+                        <div class="grid grid-cols-12">
+                          <span class="col-span-4 font-bold uppercase text-slate-900">TRƯỜNG :</span>
+                          <span id="out-edu-school" class="col-span-8 font-bold text-slate-900">-</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div>
+                      <div class="flex items-center gap-2 pb-1.5 border-b border-[#2B6CB0] mb-3">
+                        <span class="w-5 h-5 rounded-full bg-[#334155] text-white inline-flex items-center justify-center text-[10px]">
+                          <i class="fa-solid fa-briefcase"></i>
+                        </span>
+                        <h3 class="text-sm sm:text-[15px] font-bold uppercase text-[#334155] tracking-wide">
+                          KINH NGHIỆM LÀM VIỆC
+                        </h3>
+                      </div>
+
+                      <div class="space-y-1.5 text-[12px] pl-1 mb-5">
+                        <p class="font-bold text-[#1D4ED8] uppercase mb-1">I. KINH NGHIỆM LÀM VIỆC 1</p>
+                        <div class="grid grid-cols-12">
+                          <span class="col-span-4 font-bold uppercase text-slate-900">CÔNG TY:</span>
+                          <span id="out-exp1-comp" class="col-span-8 font-bold text-slate-900">-</span>
+                        </div>
+                        <div class="grid grid-cols-12">
+                          <span class="col-span-4 font-bold uppercase text-slate-900">THỜI GIAN:</span>
+                          <span id="out-exp1-time" class="col-span-8 font-bold text-slate-900">-</span>
+                        </div>
+                        <div class="grid grid-cols-12">
+                          <span class="col-span-4 font-bold uppercase text-slate-900">VỊ TRÍ:</span>
+                          <span id="out-exp1-role" class="col-span-8 font-bold text-slate-900">-</span>
+                        </div>
+                        <div class="grid grid-cols-12">
+                          <span class="col-span-4 font-bold uppercase text-slate-900">MÔ TẢ:</span>
+                          <span id="out-exp1-desc" class="col-span-8 font-bold text-slate-900 whitespace-pre-line">-</span>
+                        </div>
+                      </div>
+
+                      <div class="space-y-1.5 text-[12px] pl-1">
+                        <p class="font-bold text-[#1D4ED8] uppercase mb-1">II. KINH NGHIỆM LÀM VIỆC 2</p>
+                        <div class="grid grid-cols-12">
+                          <span class="col-span-4 font-bold uppercase text-slate-900">CÔNG TY:</span>
+                          <span id="out-exp2-comp" class="col-span-8 font-bold text-slate-900">-</span>
+                        </div>
+                        <div class="grid grid-cols-12">
+                          <span class="col-span-4 font-bold uppercase text-slate-900">THỜI GIAN:</span>
+                          <span id="out-exp2-time" class="col-span-8 font-bold text-slate-900">-</span>
+                        </div>
+                        <div class="grid grid-cols-12">
+                          <span class="col-span-4 font-bold uppercase text-slate-900">VỊ TRÍ:</span>
+                          <span id="out-exp2-role" class="col-span-8 font-bold text-slate-900">-</span>
+                        </div>
+                        <div class="grid grid-cols-12">
+                          <span class="col-span-4 font-bold uppercase text-slate-900">MÔ TẢ:</span>
+                          <span id="out-exp2-desc" class="col-span-8 font-bold text-slate-900 whitespace-pre-line">-</span>
+                        </div>
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MODAL XEM TRƯỚC PDF TOÀN MÀN HÌNH ==================== -->
+  <div id="pdf-preview-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/75 backdrop-blur-xs p-4 overflow-y-auto">
+    <div class="bg-white rounded-2xl max-w-4xl w-full shadow-2xl overflow-hidden my-6">
+      <div class="px-5 py-3.5 bg-slate-900 text-white flex items-center justify-between">
+        <span class="text-sm font-bold"><i class="fa-solid fa-file-pdf text-brandGold mr-2"></i>Xem trước bản in PDF khổ A4</span>
+        <div class="flex items-center gap-2.5">
+          <button onclick="window.print()" class="px-4 py-1.5 rounded-lg bg-brandBlue hover:bg-brandBlueDark text-white text-xs font-bold cursor-pointer">
+            <i class="fa-solid fa-download mr-1"></i>Tải PDF ngay
+          </button>
+          <button onclick="closePDFPreviewModal()" class="w-8 h-8 rounded-lg bg-white/15 hover:bg-white/25 text-white flex items-center justify-center cursor-pointer">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+      </div>
+      <div id="pdf-modal-body" class="p-4 sm:p-8 bg-slate-200 max-h-[80vh] overflow-y-auto flex justify-center"></div>
+    </div>
+  </div>
+
+  <!-- ==================== FOOTER CHUNG ==================== -->
+  <footer class="bg-slate-900 text-slate-300 pt-10 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4 pb-6 border-b border-slate-800">
+        <div class="flex items-center gap-3">
+          <span class="diyi-fixed-logo px-3.5 py-1.5 rounded-lg font-extrabold text-sm">TẬP ĐOÀN DIYI</span>
+          <span class="text-xs sm:text-sm font-extrabold text-white uppercase">TẬP ĐOÀN DIYI TUYỂN DỤNG — HR TRỰC TIẾP: NAM QUỐC</span>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-5 text-xs font-bold">
+          <a href="https://t.me/hrnamquoc" target="_blank" class="text-sky-400 hover:text-white transition-colors">
+            <i class="fa-brands fa-telegram mr-1"></i>Telegram: @hrnamquoc
+          </a>
+          <a href="https://t.me/hrnamquocvieclam1" target="_blank" class="text-brandGold hover:text-white transition-colors">
+            <i class="fa-solid fa-bullhorn mr-1"></i>Kênh Tele: @hrnamquocvieclam1
+          </a>
+          <a href="mailto:namquoc61066@gmail.com" class="text-slate-300 hover:text-white transition-colors">
+            <i class="fa-solid fa-envelope mr-1 text-brandGold"></i>Mail: namquoc61066@gmail.com
+          </a>
+        </div>
+      </div>
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <p>© TẬP ĐOÀN DIYI • Tuyển dụng chính thức by HR NAM QUỐC</p>
+        <p>Hỗ trợ ứng viên 24/7 qua Telegram: <a href="https://t.me/hrnamquoc" target="_blank" class="text-sky-400 hover:underline font-bold">@hrnamquoc</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== NÚT CHAT TELEGRAM CỐ ĐỊNH GÓC PHẢI DƯỚI ==================== -->
+  <a href="https://t.me/hrnamquoc" target="_blank" rel="noopener noreferrer" 
+     class="telegram-float-btn fixed bottom-5 right-5 z-50 flex items-center gap-3 px-4 py-3 sm:px-5 sm:py-3.5 rounded-2xl bg-gradient-to-r from-[#0088cc] to-brandBlue text-white shadow-xl border-2 border-white/80 hover:scale-105 transition-transform">
+    <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white text-[#0088cc] flex items-center justify-center shrink-0 shadow-sm">
+      <i class="fa-brands fa-telegram text-2xl"></i>
+    </div>
+    <div class="text-left leading-tight">
+      <span class="block text-[10px] sm:text-[11px] font-bold text-blue-100 uppercase tracking-wider">HỖ TRỢ 24/7</span>
+      <span class="block text-xs sm:text-sm font-extrabold tracking-wide">CHAT TELEGRAM</span>
+    </div>
+  </a>
+
+  <!-- ==================== JAVASCRIPT DỮ LIỆU CHI TIẾT TỪNG VỊ TRÍ & TẠO CV ==================== -->
+  <script>
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    function toggleMobileMenu() { mobileMenu.classList.toggle('hidden'); }
+    mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+
+    // Kho dữ liệu chi tiết từng vị trí (gồm đầy đủ Sale Online 1, Sale Online 2 từ sale2.html, và 4 file PDF của Tập đoàn DIYI)
+    const jobDatabase = {
+      sale1: {
+        title: 'SALE ONLINE 1',
+        intro: 'Vị trí dành cho ứng viên có khả năng sử dụng mạng xã hội, tư duy nhanh nhạy, biết thao tác máy tính cơ bản và mong muốn phát triển trong lĩnh vực sale online tại Tập đoàn DIYI.',
+        badges: ['Toàn thời gian', 'Độ tuổi: 18–35', 'Ca làm: 13:00–22:00', 'Nghỉ 4 ngày/tháng'],
+        html: `
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-3">I. Yêu cầu cơ bản</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/70">
+                <p class="font-extrabold text-brandBlue text-xs uppercase mb-1.5">Yêu cầu ứng viên</p>
+                <p class="text-sm text-slate-700">Nam hoặc nữ, độ tuổi từ 18 đến 35. Am hiểu mạng xã hội. Có tư duy nhạy bén, suy nghĩ logic trong công việc và cuộc sống hằng ngày.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/70">
+                <p class="font-extrabold text-brandBlue text-xs uppercase mb-1.5">Kỹ năng máy tính</p>
+                <p class="text-sm text-slate-700">Biết sử dụng vi tính văn phòng cơ bản. Tốc độ đánh máy tối thiểu 35 từ/phút. Thao tác sử dụng máy tính cá nhân (PC/Laptop) ở mức trung bình đến khá.</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">II. Thời gian làm việc</h3>
+            <p>Thời gian làm việc: <strong>13:00–22:00</strong>. Khung nghỉ ca: <strong>16:00–19:00</strong>. Mỗi tháng được nghỉ <strong>4 ngày</strong>. Thời gian làm online tại Việt Nam không dưới 6 tiếng, căn cứ theo lịch thực tế do quản lý sắp xếp.</p>
+          </div>
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-3">III. Chỉ tiêu khách hàng</h3>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-3">
+              <div class="p-3.5 rounded-xl bg-blue-50 border border-blue-100 text-center">
+                <p class="text-xl font-extrabold text-brandBlue">3 khách</p>
+                <p class="text-xs font-bold text-slate-600 mt-0.5">Tháng thử việc 1</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-blue-50 border border-blue-100 text-center">
+                <p class="text-xl font-extrabold text-brandBlue">5 khách</p>
+                <p class="text-xs font-bold text-slate-600 mt-0.5">Tháng thử việc 2</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-blue-50 border border-blue-100 text-center">
+                <p class="text-xl font-extrabold text-brandBlue">7 khách</p>
+                <p class="text-xs font-bold text-slate-600 mt-0.5">Tháng 3 / Chính thức</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-200/70 text-center">
+                <p class="text-xl font-extrabold text-amber-700">800K</p>
+                <p class="text-xs font-bold text-slate-600 mt-0.5">Nạp tối thiểu/khách</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-3">IV. Thu nhập và lương cơ bản</h3>
+            <div class="overflow-x-auto rounded-xl border border-slate-200">
+              <table class="w-full text-left text-sm">
+                <thead class="bg-slate-100 text-slate-800 font-extrabold">
+                  <tr><th class="px-4 py-3">Giai đoạn</th><th class="px-4 py-3">Mức lương cơ bản</th></tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 font-semibold">
+                  <tr><td class="px-4 py-2.5">Tháng thứ 1</td><td class="px-4 py-2.5 text-brandBlue font-extrabold">10.000.000 đồng</td></tr>
+                  <tr><td class="px-4 py-2.5">Tháng thứ 2</td><td class="px-4 py-2.5 text-brandBlue font-extrabold">10.000.000 đồng</td></tr>
+                  <tr><td class="px-4 py-2.5">Từ tháng thứ 3</td><td class="px-4 py-2.5 text-brandBlue font-extrabold">15.000.000 đồng</td></tr>
+                  <tr><td class="px-4 py-2.5">Sau khi đủ 6 tháng</td><td class="px-4 py-2.5 text-emerald-600 font-extrabold">20.000.000 đồng</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-3">V. Tỷ lệ hoa hồng</h3>
+            <div class="overflow-x-auto rounded-xl border border-slate-200">
+              <table class="w-full text-left text-sm">
+                <thead class="bg-slate-100 text-slate-800 font-extrabold">
+                  <tr><th class="px-4 py-3">Mức lợi nhuận thực tế</th><th class="px-4 py-3">Tỷ lệ hoa hồng</th></tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 font-semibold">
+                  <tr><td class="px-4 py-2.5">300 triệu trở xuống</td><td class="px-4 py-2.5 font-extrabold">9%</td></tr>
+                  <tr><td class="px-4 py-2.5">Từ 300 triệu trở lên</td><td class="px-4 py-2.5 font-extrabold">12%</td></tr>
+                  <tr><td class="px-4 py-2.5">Từ 700 triệu trở lên</td><td class="px-4 py-2.5 font-extrabold text-brandBlue">17%</td></tr>
+                  <tr><td class="px-4 py-2.5">Từ 2 tỷ trở lên</td><td class="px-4 py-2.5 font-extrabold text-emerald-600">22%</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `
+      },
+      sale2: {
+        title: 'SALE ONLINE 2',
+        intro: 'Vị trí dành cho ứng viên am hiểu mạng xã hội, có tư duy nhanh nhạy, biết sử dụng máy tính cơ bản và có khả năng tìm kiếm, tư vấn, chăm sóc khách hàng trực tuyến tại Tập đoàn DIYI.',
+        badges: ['Toàn thời gian', 'Độ tuổi: 18–35', 'Ca làm: 12:00–22:30', 'Off 3 ngày/tháng'],
+        html: `
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-3">I. Yêu cầu công việc</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/70">
+                <p class="font-extrabold text-brandBlue text-xs uppercase mb-1.5">Yêu cầu ứng viên</p>
+                <p class="text-sm text-slate-700">Nam hoặc nữ, độ tuổi từ <strong>18 đến 35</strong>. Am hiểu về mạng xã hội. Có tìm hiểu hoặc hiểu biết về dịch vụ giải trí trực tuyến. Có tư duy nhạy bén, suy nghĩ logic trong công việc và cuộc sống hằng ngày.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/70">
+                <p class="font-extrabold text-brandBlue text-xs uppercase mb-1.5">Kỹ năng máy tính</p>
+                <p class="text-sm text-slate-700">Sử dụng vi tính văn phòng cơ bản. Tốc độ đánh máy tối thiểu <strong>35 từ/phút</strong>. Thao tác sử dụng máy tính ở mức trung bình đến khá.</p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-3">II. Nội dung công việc</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="p-4 rounded-2xl bg-white border border-slate-200/80 shadow-2xs">
+                <span class="inline-block px-2.5 py-0.5 rounded-lg bg-brandBlueLight text-brandBlue text-xs font-extrabold mb-1.5">01 · Tìm kiếm khách hàng</span>
+                <p class="text-sm text-slate-600">Tìm kiếm khách hàng thông qua các trang mạng xã hội và dẫn khách đến trang web của công ty.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-white border border-slate-200/80 shadow-2xs">
+                <span class="inline-block px-2.5 py-0.5 rounded-lg bg-brandBlueLight text-brandBlue text-xs font-extrabold mb-1.5">02 · Tư vấn và giới thiệu</span>
+                <p class="text-sm text-slate-600">Nhắn tin hoặc gọi điện giới thiệu sản phẩm, chương trình khuyến mãi và hướng dẫn trải nghiệm trên trang.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-white border border-slate-200/80 shadow-2xs">
+                <span class="inline-block px-2.5 py-0.5 rounded-lg bg-brandBlueLight text-brandBlue text-xs font-extrabold mb-1.5">03 · Hướng dẫn khách hàng</span>
+                <p class="text-sm text-slate-600">Hỗ trợ đăng ký thành viên, hướng dẫn nạp tiền, rút tiền và giải quyết thắc mắc của khách.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-white border border-slate-200/80 shadow-2xs">
+                <span class="inline-block px-2.5 py-0.5 rounded-lg bg-brandBlueLight text-brandBlue text-xs font-extrabold mb-1.5">04 · Chăm sóc và duy trì</span>
+                <p class="text-sm text-slate-600">Chăm sóc, duy trì mối quan hệ khách hàng và hoàn thành chỉ tiêu khách hợp lệ hằng tháng.</p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">III. Thời gian làm việc</h3>
+            <p>Thời gian làm việc: <strong>12:00–22:30</strong>. Thời gian nghỉ ngơi: <strong>16:30–18:30</strong>. Mỗi tháng được nghỉ <strong>3 ngày</strong>. Nhân viên nữ được nghỉ thêm <strong>nửa ngày đặc biệt</strong>.</p>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-3">IV. Chỉ tiêu đối với nhân viên</h3>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-3">
+              <div class="p-3.5 rounded-xl bg-blue-50 border border-blue-100 text-center">
+                <p class="text-xl font-extrabold text-brandBlue">6 khách</p>
+                <p class="text-xs font-bold text-slate-600 mt-0.5">Tháng thứ 1</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-blue-50 border border-blue-100 text-center">
+                <p class="text-xl font-extrabold text-brandBlue">8 khách</p>
+                <p class="text-xs font-bold text-slate-600 mt-0.5">Tháng thứ 2</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-blue-50 border border-blue-100 text-center">
+                <p class="text-xl font-extrabold text-brandBlue">10 khách</p>
+                <p class="text-xs font-bold text-slate-600 mt-0.5">Tháng thứ 3</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200/70 text-center">
+                <p class="text-xl font-extrabold text-emerald-700">15 khách</p>
+                <p class="text-xs font-bold text-slate-600 mt-0.5">Sau chuyển chính</p>
+              </div>
+            </div>
+            <p class="text-sm text-slate-700 mb-1.5">• <strong>Tiêu chuẩn xét duyệt khách:</strong> nạp tối thiểu <strong>800.000 đồng</strong> và tổng cược đạt <strong>2.400.000 đồng</strong>.</p>
+            <p class="text-xs text-slate-500">• Nhận việc từ ngày 1 đến ngày 20 trong tháng: tháng sau mới bắt đầu tính chỉ tiêu 8. Nhận việc sau ngày 20 trong tháng: tháng đó không áp đặt chỉ tiêu; tháng thứ 2 mới bắt đầu tính chỉ tiêu 6.</p>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-3">V. Lưu ý đối với nhân viên mới và có kinh nghiệm</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/70">
+                <p class="font-extrabold text-slate-900 text-xs uppercase mb-1.5">Nhân viên chưa có kinh nghiệm</p>
+                <p class="text-sm text-slate-700">Có thể được ghép vào team quảng cáo để học kinh nghiệm. Nhân viên học việc áp dụng chỉ tiêu 6. Giai đoạn chỉ tiêu 6 không hỗ trợ chạy quảng cáo.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/70">
+                <p class="font-extrabold text-slate-900 text-xs uppercase mb-1.5">Nhân viên có kinh nghiệm</p>
+                <p class="text-sm text-slate-700">Có thể chọn bắt đầu tháng đầu với chỉ tiêu 8 (không thưởng 1.000.000đ). Nếu được đánh giá đã có kinh nghiệm, áp dụng chỉ tiêu 10 và được thưởng <strong>1.000.000 đồng</strong> vào lương tháng đầu nếu làm đủ tháng.</p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-3">VI. Mức lương và thu nhập</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-2">
+              <div class="p-4 rounded-2xl bg-blue-50 border border-blue-100">
+                <p class="text-xs font-extrabold text-brandBlue uppercase">THỬ VIỆC</p>
+                <p class="text-2xl font-extrabold text-slate-900 mt-1">17.000.000 đồng</p>
+                <p class="text-xs font-semibold text-slate-600 mt-1">+ Hoa hồng thành tích + thưởng KPI + thưởng số liệu.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200/70">
+                <p class="text-xs font-extrabold text-emerald-700 uppercase">CHUYỂN CHÍNH</p>
+                <p class="text-2xl font-extrabold text-slate-900 mt-1">22.000.000 đồng</p>
+                <p class="text-xs font-semibold text-slate-600 mt-1">+ Hoa hồng thành tích + thưởng KPI + thưởng số liệu.</p>
+              </div>
+            </div>
+            <p class="text-xs text-slate-500">* Nếu năng lực tốt, từ tháng thứ 2 có thể chuyển chính với mức lương 22.000.000 đồng. Công ty không cho phép tất cả các hành vi làm giả số liệu.</p>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-3">VII. Tỷ lệ hoa hồng</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mb-2">Công thức trong JD: <strong>(Tổng nạp − Tổng rút − Phí quảng cáo − 13% phí sàn) × tỷ lệ hoa hồng</strong>.</p>
+            <div class="overflow-x-auto rounded-xl border border-slate-200">
+              <table class="w-full text-left text-sm">
+                <thead class="bg-slate-100 text-slate-800 font-extrabold">
+                  <tr><th class="px-4 py-2.5">Mức lợi nhuận thực tế</th><th class="px-4 py-2.5">Tỷ lệ hoa hồng</th></tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 font-semibold">
+                  <tr><td class="px-4 py-2">300 triệu trở xuống</td><td class="px-4 py-2 font-extrabold">7%</td></tr>
+                  <tr><td class="px-4 py-2">Từ 300 triệu trở lên</td><td class="px-4 py-2 font-extrabold">10%</td></tr>
+                  <tr><td class="px-4 py-2">Từ 700 triệu trở lên</td><td class="px-4 py-2 font-extrabold text-brandBlue">15%</td></tr>
+                  <tr><td class="px-4 py-2">Từ 2 tỷ trở lên</td><td class="px-4 py-2 font-extrabold text-emerald-600">20%</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-3">VIII. Cách tính điểm khách</h3>
+            <p class="text-sm text-slate-600 mb-2">Mỗi khách tối đa <strong>4 điểm</strong>, dựa vào tổng cược để tính điểm:</p>
+            <div class="overflow-x-auto rounded-xl border border-slate-200">
+              <table class="w-full text-left text-sm">
+                <thead class="bg-slate-100 text-slate-800 font-extrabold">
+                  <tr><th class="px-4 py-2.5">Tổng cược</th><th class="px-4 py-2.5">Điểm</th></tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 font-semibold">
+                  <tr><td class="px-4 py-2">2.400.000 đồng</td><td class="px-4 py-2 font-extrabold">1 điểm</td></tr>
+                  <tr><td class="px-4 py-2">4.800.000 đồng</td><td class="px-4 py-2 font-extrabold">2 điểm</td></tr>
+                  <tr><td class="px-4 py-2">7.200.000 đồng</td><td class="px-4 py-2 font-extrabold text-brandBlue">3 điểm</td></tr>
+                  <tr><td class="px-4 py-2">15.000.000 đồng</td><td class="px-4 py-2 font-extrabold text-emerald-600">4 điểm</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-3">IX. Chỉ tiêu thưởng phạt KPI</h3>
+            <div class="overflow-x-auto rounded-xl border border-slate-200 mb-2">
+              <table class="w-full text-left text-xs sm:text-sm">
+                <thead class="bg-slate-100 text-slate-800 font-extrabold">
+                  <tr>
+                    <th class="px-3 py-2.5">Giai đoạn</th>
+                    <th class="px-3 py-2.5">Chỉ tiêu</th>
+                    <th class="px-3 py-2.5">Điểm</th>
+                    <th class="px-3 py-2.5">Thưởng</th>
+                    <th class="px-3 py-2.5">Phạt</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 font-semibold">
+                  <tr><td class="px-3 py-2">Ngày 1–10</td><td class="px-3 py-2">8</td><td class="px-3 py-2">≥ 15</td><td class="px-3 py-2 text-emerald-600 font-bold">500.000</td><td class="px-3 py-2">—</td></tr>
+                  <tr><td class="px-3 py-2">Ngày 1–10</td><td class="px-3 py-2">10</td><td class="px-3 py-2">≥ 18</td><td class="px-3 py-2 text-emerald-600 font-bold">500.000</td><td class="px-3 py-2">—</td></tr>
+                  <tr><td class="px-3 py-2">Ngày 1–10</td><td class="px-3 py-2">15</td><td class="px-3 py-2">≥ 21</td><td class="px-3 py-2 text-emerald-600 font-bold">500.000</td><td class="px-3 py-2">—</td></tr>
+                  <tr><td class="px-3 py-2">Ngày 11–20</td><td class="px-3 py-2">8</td><td class="px-3 py-2">≥ 18</td><td class="px-3 py-2 text-emerald-600 font-bold">500.000</td><td class="px-3 py-2">—</td></tr>
+                  <tr><td class="px-3 py-2">Ngày 11–20</td><td class="px-3 py-2">8</td><td class="px-3 py-2">&lt; 10</td><td class="px-3 py-2">—</td><td class="px-3 py-2 text-red-500 font-bold">500.000</td></tr>
+                  <tr><td class="px-3 py-2">Ngày 11–20</td><td class="px-3 py-2">10</td><td class="px-3 py-2">≥ 21</td><td class="px-3 py-2 text-emerald-600 font-bold">500.000</td><td class="px-3 py-2">—</td></tr>
+                  <tr><td class="px-3 py-2">Ngày 11–20</td><td class="px-3 py-2">10</td><td class="px-3 py-2">&lt; 12</td><td class="px-3 py-2">—</td><td class="px-3 py-2 text-red-500 font-bold">500.000</td></tr>
+                  <tr><td class="px-3 py-2">Ngày 11–20</td><td class="px-3 py-2">15</td><td class="px-3 py-2">≥ 24</td><td class="px-3 py-2 text-emerald-600 font-bold">500.000</td><td class="px-3 py-2">—</td></tr>
+                  <tr><td class="px-3 py-2">Ngày 11–20</td><td class="px-3 py-2">15</td><td class="px-3 py-2">&lt; 18</td><td class="px-3 py-2">—</td><td class="px-3 py-2 text-red-500 font-bold">500.000</td></tr>
+                  <tr><td class="px-3 py-2">Ngày 21–31</td><td class="px-3 py-2">8</td><td class="px-3 py-2">≥ 21</td><td class="px-3 py-2 text-emerald-600 font-bold">2.000.000</td><td class="px-3 py-2">—</td></tr>
+                  <tr><td class="px-3 py-2">Ngày 21–31</td><td class="px-3 py-2">8</td><td class="px-3 py-2">&lt; 13</td><td class="px-3 py-2">—</td><td class="px-3 py-2 text-red-500 font-bold">800.000</td></tr>
+                  <tr><td class="px-3 py-2">Ngày 21–31</td><td class="px-3 py-2">10</td><td class="px-3 py-2">≥ 24</td><td class="px-3 py-2 text-emerald-600 font-bold">2.000.000</td><td class="px-3 py-2">—</td></tr>
+                  <tr><td class="px-3 py-2">Ngày 21–31</td><td class="px-3 py-2">10</td><td class="px-3 py-2">&lt; 15</td><td class="px-3 py-2">—</td><td class="px-3 py-2 text-red-500 font-bold">800.000</td></tr>
+                  <tr><td class="px-3 py-2">Ngày 21–31</td><td class="px-3 py-2">15</td><td class="px-3 py-2">≥ 27</td><td class="px-3 py-2 text-emerald-600 font-bold">2.000.000</td><td class="px-3 py-2">—</td></tr>
+                  <tr><td class="px-3 py-2">Ngày 21–31</td><td class="px-3 py-2">15</td><td class="px-3 py-2">&lt; 21</td><td class="px-3 py-2">—</td><td class="px-3 py-2 text-red-500 font-bold">1.200.000</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="text-xs text-slate-500">Thiếu 1 chỉ tiêu trừ 500.000 đồng. Khách thuộc giai đoạn nào phải được ghi nhận trong đúng giai đoạn đó.</p>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">X. Cách tính lương nghỉ việc hoặc bị sa thải</h3>
+            <p class="text-sm text-slate-700 mb-2">Nếu nghỉ việc hoặc bị sa thải mà không đạt chỉ tiêu yêu cầu trong tháng, lương được tính dựa vào số khách hợp lệ: <strong>{(số khách hợp lệ × 1.350.000 đồng) / 30 hoặc 31 ngày} × số ngày công thực tế</strong>. Hoa hồng tính theo lợi nhuận; nghỉ việc sau ngày 25 mới có hoa hồng. Ngày 10 là ngày chốt lương của tháng trước.</p>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">XI. Thời điểm hiệu lực</h3>
+            <p class="text-sm text-slate-700">Chính sách áp dụng chính thức cho bộ phận Sale Online 2 thuộc <strong>Tập đoàn DIYI</strong>.</p>
+          </div>
+        `
+      },
+      cskh: {
+        title: 'CSKH ONLINE - TẬP ĐOÀN DIYI',
+        intro: 'Chế độ chính thức bộ phận Chăm sóc khách hàng trực tuyến tại Tập đoàn DIYI. Lương căn bản 15.000.000 VNĐ + thưởng KPI tăng không giới hạn + trợ cấp máy tính 5.000.000 VNĐ.',
+        badges: ['Toàn thời gian', 'Nữ: 18–35 tuổi', '3 ca đảo (10 tiếng)', 'Nghỉ 4 ngày/tháng'],
+        html: `
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">1. YÊU CẦU VỊ TRÍ</h3>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li>Yêu cầu có kinh nghiệm làm CSKH trên <strong>6 tháng</strong>.</li>
+              <li>Yêu cầu <strong>nữ, tuổi từ 18 - 35 tuổi</strong>, không giới hạn quốc tịch.</li>
+              <li>Yêu cầu cơ bản gõ chữ Việt Nam mỗi phút <strong>40 chữ trở lên</strong>, dễ hòa hợp, khả năng thực thi cao, tiếp nhận đảo ca, tuân theo sự sắp xếp của công ty.</li>
+              <li>Tự trang bị máy tính, mạng, thiết bị văn phòng.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-3">2. MỨC LƯƠNG &amp; THƯỞNG HIỆU SUẤT</h3>
+            <p class="mb-3">Công thức: <strong>Mức lương nhân viên = Lương căn bản + Thưởng hiệu suất + Thưởng khác</strong>.</p>
+            <div class="overflow-x-auto rounded-xl border border-slate-200 mb-3">
+              <table class="w-full text-left text-sm">
+                <thead class="bg-slate-100 text-slate-800 font-extrabold">
+                  <tr>
+                    <th class="px-4 py-3">Thời gian nhận việc</th>
+                    <th class="px-4 py-3">Lương căn bản</th>
+                    <th class="px-4 py-3">Thưởng hiệu suất (KPI)</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 font-semibold">
+                  <tr><td class="px-4 py-2.5">Tháng 1 (Thử việc)</td><td class="px-4 py-2.5 text-brandBlue font-extrabold">15.000.000 VNĐ</td><td class="px-4 py-2.5 text-slate-500">Không có</td></tr>
+                  <tr><td class="px-4 py-2.5">Tháng 2 (Thử việc)</td><td class="px-4 py-2.5 text-brandBlue font-extrabold">15.000.000 VNĐ</td><td class="px-4 py-2.5 text-slate-500">Không có</td></tr>
+                  <tr><td class="px-4 py-2.5">Tháng 3 (Chính thức)</td><td class="px-4 py-2.5 text-brandBlue font-extrabold">15.000.000 VNĐ</td><td class="px-4 py-2.5 text-emerald-600 font-extrabold">5.000.000 VNĐ</td></tr>
+                  <tr><td class="px-4 py-2.5">Tháng 6</td><td class="px-4 py-2.5 text-brandBlue font-extrabold">15.000.000 VNĐ</td><td class="px-4 py-2.5 text-emerald-600 font-extrabold">6.000.000 VNĐ</td></tr>
+                  <tr><td class="px-4 py-2.5">Tháng 9</td><td class="px-4 py-2.5 text-brandBlue font-extrabold">15.000.000 VNĐ</td><td class="px-4 py-2.5 text-emerald-600 font-extrabold">7.000.000 VNĐ</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <ul class="list-disc pl-5 space-y-1.5 text-sm">
+              <li>Thử việc 2 tháng, có năng lực có thể chuyển chính sớm; sau chuyển chính tiền thưởng KPI là <strong>5.000.000 VNĐ</strong>, sau đó cứ mỗi 3 tháng tăng <strong>1.000.000 VNĐ</strong> tiền KPI không giới hạn.</li>
+              <li><strong>Không giam giữ lương, không trừ lương. Nhận lương vào trước ngày 15 hàng tháng.</strong></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">3. ĐÃI NGỘ PHÚC LỢI</h3>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li><strong>Thưởng lương tháng 13</strong> khi làm việc vào ngày Tết Nguyên Đán (từ 30 tháng Chạp đến mùng 6 tháng Giêng).</li>
+              <li><strong>Trợ cấp máy tính công việc CSKH online:</strong> Phụ cấp mỗi người <strong>5.000.000 VNĐ</strong>, phát cùng tháng lương thứ nhất (trên 6 tháng nghỉ việc miễn đền).</li>
+              <li><strong>Phép năm có lương:</strong> Mỗi năm đủ thâm niên được hưởng 7 ngày nghỉ phép năm có lương; nếu không nghỉ phép được nhận khoản trợ cấp <strong>8.000.000 VNĐ</strong>.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">4. THỜI GIAN LÀM VIỆC &amp; LƯU TRÌNH NHẬN VIỆC</h3>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li>Thời gian làm việc: <strong>10 tiếng</strong> (bao gồm 30 phút ăn cơm), 3 ca đảo. Mỗi tháng được nghỉ phép <strong>4 ngày</strong>. Tăng ca tối đa 2 ngày/tháng hưởng lương <strong>1,5 lần</strong>.</li>
+              <li>Sau khi phỏng vấn thành công, tổ chức đào tạo online khoảng <strong>2 - 3 tuần</strong>. Hoàn thành khóa đào tạo sẽ sắp xếp về nhà làm việc.</li>
+            </ul>
+          </div>
+        `
+      },
+      fk: {
+        title: 'CHẾ ĐỘ BỘ PHẬN FK ONLINE - DIYI',
+        intro: 'Vị trí Kiểm soát rủi ro trực tuyến (FK Online) tại Tập đoàn DIYI. Lương căn bản 15.000.000 VND + thưởng KPI tăng 1.000.000 VND mỗi 3 tháng không giới hạn + trợ cấp máy tính 5.000.000 VND.',
+        badges: ['Toàn thời gian', 'Nam/Nữ: 18–35 tuổi', 'Kinh nghiệm FK > 6 tháng', 'Nghỉ 4 ngày/tháng'],
+        html: `
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">1. YÊU CẦU VỊ TRÍ</h3>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li>(1) Yêu cầu có kinh nghiệm làm <strong>FK trên 6 tháng</strong>, nắm rõ về nghiệp vụ chuyên ngành FK, thể thao cược bất thường, sảnh lỗi lỗ hổng game, sale chạy chỉ tiêu, tất cả các loại lạm dụng khuyến mãi, đại lý ngoài chạy âm.</li>
+              <li>(2) Không phân biệt nam nữ, tuổi từ <strong>18 - 35 tuổi</strong>, không giới hạn quốc tịch.</li>
+              <li>(3) Yêu cầu cơ bản gõ chữ Việt Nam mỗi phút <strong>40 chữ trở lên</strong>, dễ hòa hợp, khả năng thực thi cao, tiếp nhận đảo ca, tuân theo sự sắp xếp của công ty.</li>
+              <li>(4) Tự trang bị máy tính, mạng, thiết bị văn phòng.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-3">2. MỨC LƯƠNG</h3>
+            <p class="mb-3">Mức lương nhân viên = <strong>lương căn bản + thưởng hiệu suất + thưởng khác</strong>.</p>
+            <p class="font-extrabold text-brandBlue text-xs uppercase mb-2">➢ LƯƠNG CĂN BẢN</p>
+            <div class="overflow-x-auto rounded-xl border border-slate-200 mb-3">
+              <table class="w-full text-left text-sm">
+                <thead class="bg-slate-100 text-slate-800 font-extrabold">
+                  <tr>
+                    <th class="px-4 py-3">Thời gian nhận việc</th>
+                    <th class="px-4 py-3">Lương căn bản</th>
+                    <th class="px-4 py-3">Thưởng hiệu suất</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 font-semibold">
+                  <tr><td class="px-4 py-2.5">Tháng 1</td><td class="px-4 py-2.5 text-brandBlue font-extrabold">15.000.000 VND</td><td class="px-4 py-2.5 text-slate-500">Không có</td></tr>
+                  <tr><td class="px-4 py-2.5">Tháng 2</td><td class="px-4 py-2.5 text-brandBlue font-extrabold">15.000.000 VND</td><td class="px-4 py-2.5 text-slate-500">Không có</td></tr>
+                  <tr><td class="px-4 py-2.5">Tháng 3</td><td class="px-4 py-2.5 text-brandBlue font-extrabold">15.000.000 VND</td><td class="px-4 py-2.5 text-emerald-600 font-extrabold">5.000.000 VND</td></tr>
+                  <tr><td class="px-4 py-2.5">Tháng 6</td><td class="px-4 py-2.5 text-brandBlue font-extrabold">15.000.000 VND</td><td class="px-4 py-2.5 text-emerald-600 font-extrabold">6.000.000 VND</td></tr>
+                  <tr><td class="px-4 py-2.5">Tháng 9</td><td class="px-4 py-2.5 text-brandBlue font-extrabold">15.000.000 VND</td><td class="px-4 py-2.5 text-emerald-600 font-extrabold">7.000.000 VND</td></tr>
+                  <tr><td class="px-4 py-2.5 text-slate-400">...</td><td class="px-4 py-2.5 text-slate-400">...</td><td class="px-4 py-2.5 text-slate-400">...</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <ul class="list-disc pl-5 space-y-1.5 text-sm">
+              <li>1. Lương cơ bản trong thời gian thử việc là <strong>15.000.000 VND</strong>, thử việc 2 tháng, có năng lực có thể chuyển chính sớm; thời gian thử việc không có KPI, sau chuyển chính tiền thưởng KPI là <strong>5.000.000 VND</strong>. Sau đó cứ mỗi 3 tháng tăng <strong>1.000.000 VND</strong> tiền KPI, tương tự như vậy, tiền thưởng KPI tăng không giới hạn.</li>
+              <li>2. Thưởng hiệu suất được tính dựa trên điểm KPI của tháng. Làm việc tích cực, xử lý công việc tốt, điểm KPI càng cao, tiền thưởng càng cao.</li>
+              <li>3. <strong>Không giam giữ lương, không trừ lương. Nhận lương vào trước ngày 15 hàng tháng.</strong></li>
+              <li>4. Lấy ngày 15 làm tiêu chuẩn, nếu được duyệt chuyển chính trước ngày 15 của tháng đó (bao gồm cả ngày 15) thì sẽ tính ngay trong tháng đó là tháng chuyển chính. Nếu vượt quá ngày 15 (sau ngày 15) chuyển chính thì việc chuyển chính sẽ được tính vào tháng kế tiếp. Dựa trên đó, có thể tính toán chính xác thời gian điều chỉnh KPI ba tháng một lần. Tiền thưởng KPI vẫn được tính dựa trên số ngày nhân viên thực sự trở thành nhân viên chính thức và không bị ảnh hưởng bởi việc phân bổ hằng tháng.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">➢ ĐÃI NGỘ PHÚC LỢI</h3>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li>1. <strong>Thưởng lương tháng 13</strong> khi làm việc vào ngày Tết Nguyên Đán (mức lương căn bản chia đều cho 12 tháng × số tháng làm việc trong năm). Trong thời gian Tết (từ 30 tháng Chạp đến mùng 6 tháng Giêng), cần tuân thủ lịch làm việc và nghỉ phép theo lịch đã sắp xếp như bình thường. Nếu xin nghỉ phép việc riêng hoặc cúp việc, sẽ bị trừ lương tháng thứ 13.</li>
+              <li>2. <strong>Trợ cấp máy tính công việc FK online:</strong> Khi nhận việc nhân viên được phụ cấp mỗi người <strong>5.000.000 VND</strong>, sẽ phát cùng với tháng lương thứ nhất. Trong vòng 3 tháng nghỉ việc đền toàn bộ, trên 3 tháng nghỉ việc đền một nửa, trên 6 tháng nghỉ việc miễn đền (tính từ thời gian nhận việc làm chuẩn).</li>
+              <li>3. <strong>Nghỉ phép năm có lương:</strong> Vào mỗi năm đủ thâm niên, nhân viên được hưởng <strong>7 ngày nghỉ phép năm có lương</strong> (không ảnh hưởng đến chế độ nghỉ phép thường lệ 4 ngày/tháng trong tháng đó). Nếu không nghỉ phép, nhân viên có thể nhận được khoản trợ cấp là <strong>8.000.000 VNĐ</strong>. Trong trường hợp nhân viên nghỉ việc hoặc bị cho nghỉ việc trong vòng 3 tháng sau khi đã hưởng nghỉ phép có lương hoặc nhận trợ cấp, công ty sẽ yêu cầu hoàn trả lại khoản trợ cấp hoặc khấu trừ lương tương ứng với 7 ngày nghỉ phép.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">3. THỜI GIAN LÀM VIỆC</h3>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li>(1) Thời gian làm việc: <strong>10 tiếng</strong> (bao gồm 30 phút ăn cơm, thời gian ăn sẽ do quản lý sắp xếp), 3 ca đảo. Thời gian làm việc cụ thể do công ty sắp xếp.</li>
+              <li>(2) Mỗi tháng được nghỉ phép <strong>4 ngày</strong>.</li>
+              <li>(3) Mỗi tháng được tăng ca tối đa <strong>2 ngày</strong>, lương tăng ca bằng <strong>1,5 lần</strong> của lương bình thường trong tháng (lương tháng/số ngày trong tháng × 1,5).</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">4. LƯU TRÌNH NHẬN VIỆC</h3>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li>(1) Sau khi phỏng vấn thành công, sẽ tổ chức 5 - 7 bạn cùng nhận việc vào 1 ngày để tiến hành tổ chức 1 lớp học, sẽ thông qua phương pháp đào tạo online. Mỗi khóa học sẽ kéo dài khoảng <strong>2 - 3 tuần</strong> tùy theo tình hình thực tế do người dạy sắp xếp. Thời gian nhận việc cụ thể sẽ do bộ phận hậu đài thông báo cụ thể.</li>
+              <li>(2) Sau khi khóa đào tạo hoàn thành và đạt tiêu chuẩn, có thể sắp xếp về nhà làm việc, kết nối với quản lý công ty và bộ phận OA.</li>
+              <li>(3) Nếu không đạt tiêu chuẩn đào tạo, sẽ cần kéo dài thời gian đào tạo, hoặc có thể bị sa thải.</li>
+            </ul>
+            <p class="text-xs font-extrabold text-brandBlue mt-3">Thời gian có hiệu lực: 01/11/2026</p>
+          </div>
+        `
+      },
+      media: {
+        title: 'CHẾ ĐỘ NHÂN VIÊN MEDIA - DIYI',
+        intro: 'Sáng tạo nội dung, bắt trend mạng xã hội (TikTok, YouTube, Twitter, Instagram) và phát triển kênh cộng đồng cho Tập đoàn DIYI. Hỗ trợ cả hình thức làm Online và Offline.',
+        badges: ['Online / Offline', 'Dưới 30 tuổi', 'Ca: 12:00–22:00', 'Tháng off 4 ngày'],
+        html: `
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">I. YÊU CẦU VỊ TRÍ</h3>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li>Đánh máy <strong>40 chữ mỗi phút</strong>, không giới hạn nam nữ, <strong>dưới 30 tuổi</strong>.</li>
+              <li>Tốt nghiệp trình độ Trung cấp trở lên nhóm ngành liên quan. Ưu tiên ứng viên từng làm việc ở các công ty truyền thông, nghệ thuật, giải trí.</li>
+              <li>Có khả năng làm việc độc lập, sáng tạo, nắm bắt nhanh xu hướng trend trên <strong>TikTok, YouTube, Twitter, Instagram</strong> và các kênh thông tin xã hội khác.</li>
+              <li>Có kinh nghiệm làm việc đa chức năng với đội nhóm nội bộ và bên ngoài; kỹ năng quản lý thời gian hiệu quả.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">II. MÔ TẢ CÔNG VIỆC</h3>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li>Lập kế hoạch phát triển cộng đồng mạng xã hội và các trang thông tin liên quan đến công ty nhằm đưa thương hiệu đến gần hơn với khách hàng.</li>
+              <li>Chịu trách nhiệm lưu trữ cơ sở dữ liệu hình ảnh, video; làm việc với các Celeb, KOL theo từng dự án.</li>
+              <li>Nắm bắt xu hướng và sáng tạo ý tưởng mới cho kênh TikTok, YouTube, Twitter, Instagram; thực hiện chiến lược tăng tương tác, tối ưu hiệu suất kênh.</li>
+              <li>Báo cáo tiến độ theo tuần, tháng, quý lên Ban Giám đốc.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-3">III. MỨC LƯƠNG &amp; THỜI GIAN LÀM VIỆC</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-3">
+              <div class="p-4 rounded-2xl bg-blue-50 border border-blue-100">
+                <p class="font-extrabold text-brandBlue uppercase text-xs mb-2">HÌNH THỨC ONLINE</p>
+                <p class="text-sm font-bold text-slate-800">• Thử việc: <span class="text-brandBlue">11.000.000 VNĐ</span></p>
+                <p class="text-sm font-bold text-slate-800">• Chính thức: <span class="text-brandBlue">12.000.000 VNĐ</span></p>
+                <p class="text-sm font-bold text-emerald-700 mt-1">• Thưởng KPI: 1.000.000 – 10.000.000 VNĐ/tháng</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200/70">
+                <p class="font-extrabold text-amber-800 uppercase text-xs mb-2">HÌNH THỨC OFFLINE (TẠI GEORGIA)</p>
+                <p class="text-sm font-bold text-slate-800">• Thử việc: <span class="text-amber-700">22.000.000 VNĐ</span></p>
+                <p class="text-sm font-bold text-slate-800">• Chính thức: <span class="text-amber-700">24.000.000 VNĐ</span></p>
+              </div>
+            </div>
+            <p><strong>Thời gian làm việc:</strong> 12:00 – 22:00 (nghỉ ngơi 16:30 – 18:30). Tháng off 4 ngày.</p>
+          </div>
+        `
+      },
+      ads: {
+        title: 'CHẾ ĐỘ ADS ONLINE - DIYI',
+        intro: 'Trực tiếp triển khai và tối ưu các chiến dịch quảng cáo Facebook theo ngân sách được duyệt tại Tập đoàn DIYI. Thưởng chuyển chính 20.000.000 VNĐ + Hoa hồng theo tổng lợi nhuận.',
+        badges: ['Online Toàn Thời Gian', 'Ca: 12h00–22h30', 'Thưởng chuyển chính 20TR', 'Nghỉ 4 ngày/tháng'],
+        html: `
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">I. YÊU CẦU &amp; NỘI DUNG CÔNG VIỆC</h3>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li>Trực tiếp triển khai các chiến dịch quảng cáo trên <strong>Facebook</strong> theo ngân sách được duyệt.</li>
+              <li>Theo dõi, đánh giá giá thầu, giá click, giá data; kịp thời điều chỉnh khi giá lên cao và chiến dịch quảng cáo không hiệu quả.</li>
+              <li>Đề xuất các ý tưởng sáng tạo, cải tiến công tác nghiệp vụ nhằm nâng cao tốc độ và đẩy mạnh KPI.</li>
+              <li>Báo cáo quảng cáo định kỳ cho quản lý bộ phận và chủ quản. Trung thực, chịu được áp lực công việc cao.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-3">II. MỨC LƯƠNG &amp; THƯỞNG CHUYỂN CHÍNH</h3>
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-1.5 font-bold">
+              <p>• Thử việc Online: <span class="text-brandBlue">15.000.000 VNĐ</span> (Thời gian thử việc 3 tháng hoặc chuyển chính sớm hơn nếu có năng lực).</p>
+              <p>• Chuyển chính Online: <span class="text-brandBlue">20.000.000 VNĐ</span>.</p>
+              <p>• Thưởng chuyển chính: <span class="text-emerald-600">20.000.000 VNĐ</span>, cộng vào lương tháng đầu tiên chuyển chính.</p>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-3">III. HOA HỒNG &amp; THỜI GIAN LÀM VIỆC</h3>
+            <p class="mb-2">Hoa hồng được tính theo tổng lợi nhuận các hậu đài mình chạy:</p>
+            <div class="overflow-x-auto rounded-xl border border-slate-200 mb-3">
+              <table class="w-full text-left text-sm">
+                <thead class="bg-slate-100 text-slate-800 font-extrabold">
+                  <tr><th class="px-4 py-2.5">Tổng lợi nhuận</th><th class="px-4 py-2.5">Tỷ lệ hoa hồng</th></tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 font-semibold">
+                  <tr><td class="px-4 py-2">Tổng lợi nhuận &lt; 500 triệu</td><td class="px-4 py-2 font-extrabold">1,0%</td></tr>
+                  <tr><td class="px-4 py-2">Tổng lợi nhuận ≥ 500 triệu</td><td class="px-4 py-2 font-extrabold text-brandBlue">1,5%</td></tr>
+                  <tr><td class="px-4 py-2">Tổng lợi nhuận ≥ 2 tỷ</td><td class="px-4 py-2 font-extrabold text-brandBlue">1,8%</td></tr>
+                  <tr><td class="px-4 py-2">Tổng lợi nhuận ≥ 5 tỷ</td><td class="px-4 py-2 font-extrabold text-emerald-600">3,0%</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Thời gian làm việc:</strong> 8,5 giờ/ngày từ <strong>12h00 – 22h30</strong> (giờ Việt Nam), nghỉ giữa ca <strong>16h30 – 18h30</strong>. Mỗi tháng nghỉ 4 ngày.</p>
+          </div>
+        `
+      },
+      hr: {
+        title: 'JD NHÂN SỰ (HR) — TUYỂN DỤNG - ĐỒNG HÀNH - PHÁT TRIỂN',
+        intro: 'Gia nhập đội ngũ HR ngay hôm nay tại Tập đoàn DIYI! Lương cơ bản thử việc 19.600.000 VNĐ / chuyển chính 24.500.000 VNĐ + 5.000.000 VNĐ tiền ăn + 8.000.000 VNĐ ngân sách chạy quảng cáo tuyển dụng mỗi tháng.',
+        badges: ['Toàn thời gian', 'Độ tuổi: 22–30', 'Chỉ tiêu: 7 UV/tháng', 'Ngân sách Ads: 8TR/tháng'],
+        html: `
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">1. MÔ TẢ CÔNG VIỆC</h3>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li>Tuyển dụng các vị trí công ty đang tuyển dụng.</li>
+              <li>Hoàn thành chỉ tiêu <strong>7 ứng viên / tháng</strong>.</li>
+              <li>Hướng dẫn ứng viên lên hồ sơ, làm kiểm tra đánh máy.</li>
+              <li>Hướng dẫn và hỗ trợ ứng viên phỏng vấn và nhận việc.</li>
+              <li>Theo dõi và chăm sóc ứng viên trong quá trình ứng viên làm việc.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-3">2. LƯƠNG THƯỞNG</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+              <div class="p-4 rounded-2xl bg-blue-50 border border-blue-100">
+                <p class="text-xs font-extrabold text-brandBlue uppercase">LƯƠNG CƠ BẢN (THỬ VIỆC)</p>
+                <p class="text-2xl font-extrabold text-slate-900 mt-1">19.600.000 VNĐ</p>
+                <p class="text-xs font-bold text-slate-700 mt-1">+ 5.000.000 VNĐ tiền ăn + Thưởng vượt</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200/70">
+                <p class="text-xs font-extrabold text-emerald-700 uppercase">LCB CHUYỂN CHÍNH</p>
+                <p class="text-2xl font-extrabold text-slate-900 mt-1">24.500.000 VNĐ</p>
+                <p class="text-xs font-bold text-slate-700 mt-1">+ 5.000.000 VNĐ tiền ăn + Thưởng vượt</p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200/70 space-y-1.5 mb-3">
+              <p class="font-extrabold text-amber-900 text-xs uppercase mb-1">CHẾ ĐỘ THƯỞNG VƯỢT CHỈ TIÊU:</p>
+              <ul class="list-disc pl-5 space-y-1 text-sm font-semibold text-slate-800">
+                <li>Từ chỉ tiêu thứ 8 thưởng <strong class="text-brandBlue">3.000.000 VNĐ / Ứng viên</strong>.</li>
+                <li>Tuyển <strong>15 UV tháng đầu</strong> = chuyển chính ngay.</li>
+                <li>Tuyển <strong>10+7 UV / tháng</strong> thưởng <strong class="text-emerald-700">10.000.000 VNĐ</strong>.</li>
+                <li>Tuyển <strong>15+7 UV / tháng</strong> thưởng <strong class="text-emerald-700">20.000.000 VNĐ</strong>.</li>
+                <li>Tuyển <strong>20+7 UV / tháng</strong> thưởng <strong class="text-rose-600">iPhone 18 Pro Max</strong>.</li>
+              </ul>
+            </div>
+
+            <p class="text-sm text-slate-700 mb-2">• <strong>Yêu cầu chỉ tiêu hợp lệ:</strong> Ứng viên làm đủ <strong>31 ngày</strong>.</p>
+            <div class="p-3.5 rounded-xl bg-slate-100 border border-slate-200 text-xs sm:text-sm font-semibold text-slate-800">
+              <strong>Ví dụ thực tế:</strong> Tháng 10 bạn tuyển được 10 ứng viên → Trừ chỉ tiêu 7 dư 3:<br/>
+              LCB: 19.600.000 VNĐ + 5.000.000 (ăn) + 9.000.000 (vượt 3 chỉ tiêu) = <strong class="text-brandBlue text-base">33.600.000 VNĐ</strong>.
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">3. HỖ TRỢ TỪ CÔNG TY</h3>
+            <p class="p-4 rounded-2xl bg-blue-50/60 border border-blue-100 font-semibold text-slate-800">
+              • Mỗi tháng HR được cấp <strong class="text-brandBlue">8.000.000 VNĐ</strong> ngân sách chạy quảng cáo để tuyển dụng.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">4. YÊU CẦU CÔNG VIỆC</h3>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li>Nam, nữ từ <strong>22 đến 30 tuổi</strong>.</li>
+              <li>Tốt nghiệp <strong>THPT trở lên</strong>.</li>
+              <li>Có máy tính cá nhân làm việc (yêu cầu cấu hình tốt để phục vụ công việc).</li>
+              <li>Có kinh nghiệm làm <strong>Tuyển dụng trên 1 năm</strong> hoặc làm <strong>Sale Game Casino trên 1 năm</strong>.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">5. THANH TOÁN LƯƠNG</h3>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li>Lương trên 50 triệu nhận <strong>ngày 12</strong>.</li>
+              <li>Lương dưới 50 triệu nhận <strong>ngày 14</strong>.</li>
+              <li>Nghỉ việc được tất toán lương <strong>ngày 16</strong>.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">6. CHỈ TIÊU VÀ KPI / THÁNG</h3>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li>Chỉ tiêu mặc định: <strong>7 ứng viên hợp lệ / 1 tháng</strong>.</li>
+              <li>1 tháng có <strong>10 đến 15 báo cáo nhận việc thành công</strong>.</li>
+            </ul>
+          </div>
+        `
+      },
+      ads: {
+        title: 'CHẾ ĐỘ ADS ONLINE - DIYI',
+        intro: 'Trực tiếp triển khai và tối ưu các chiến dịch quảng cáo Facebook theo ngân sách được duyệt tại Tập đoàn DIYI. Thưởng chuyển chính 20.000.000 VNĐ + Hoa hồng theo tổng lợi nhuận.',
+        badges: ['Online Toàn Thời Gian', 'Ca: 12h00–22h30', 'Thưởng chuyển chính 20TR', 'Nghỉ 4 ngày/tháng'],
+        html: `
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">I. YÊU CẦU CÔNG VIỆC</h3>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li>Trực tiếp triển khai các chiến dịch quảng cáo trên <strong>Facebook</strong> theo ngân sách được duyệt.</li>
+              <li>Theo dõi, đánh giá giá thầu, giá click, giá data; kịp thời điều chỉnh khi giá lên cao và chiến dịch quảng cáo không hiệu quả.</li>
+              <li>Hoàn thành các công việc khác theo sự phân công của Trưởng bộ phận.</li>
+              <li>Báo cáo quảng cáo định kỳ cho quản lý bộ phận và chủ quản.</li>
+              <li>Thực hiện các công việc đột xuất theo yêu cầu của chủ quản và quản lý bộ phận.</li>
+              <li>Hỗ trợ bộ phận khác khi có yêu cầu.</li>
+              <li>Có tinh thần ham học hỏi, chịu được áp lực công việc.</li>
+              <li>Trung thực, có tinh thần trách nhiệm, gắn bó với công việc.</li>
+              <li>Có khả năng thích ứng và linh hoạt với công việc áp lực cao.</li>
+              <li>Chủ động trong công việc, có khả năng làm việc độc lập khi có yêu cầu.</li>
+              <li>Có tính cách ôn hòa.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">II. NỘI DUNG CÔNG VIỆC</h3>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li>Đề xuất các ý tưởng sáng tạo, cải tiến công tác nghiệp vụ nhằm nâng cao tốc độ và hiệu quả làm việc.</li>
+              <li>Đề xuất các vấn đề liên quan để đẩy mạnh KPI.</li>
+              <li>Chủ động giải quyết các vấn đề thuộc nghiệp vụ đảm trách.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-3">III. MỨC LƯƠNG</h3>
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-1.5 font-bold">
+              <p>• Thử việc Online: <span class="text-brandBlue">15.000.000 VNĐ</span>.</p>
+              <p>• Chuyển chính Online: <span class="text-brandBlue">20.000.000 VNĐ</span>.</p>
+              <p>• Thời gian thử việc: <strong>3 tháng</strong> hoặc chuyển chính sớm hơn nếu có năng lực.</p>
+              <p>• Chuyển chính thưởng <span class="text-emerald-600">20.000.000 VNĐ</span>, cộng vào lương tháng đầu tiên chuyển chính.</p>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">IV. THỜI GIAN LÀM VIỆC</h3>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li><strong>8,5 giờ/ngày:</strong> 12h00 – 22h30 (giờ Việt Nam), nghỉ giữa ca <strong>16h30 – 18h30</strong>.</li>
+              <li>Mỗi tháng nghỉ <strong>4 ngày</strong>.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-3">V. HOA HỒNG</h3>
+            <p class="mb-2">Hoa hồng được tính theo tổng lợi nhuận các hậu đài mình chạy, theo tiêu chuẩn sau:</p>
+            <div class="overflow-x-auto rounded-xl border border-slate-200 mb-3">
+              <table class="w-full text-left text-sm">
+                <thead class="bg-slate-100 text-slate-800 font-extrabold">
+                  <tr><th class="px-4 py-2.5">Tổng lợi nhuận</th><th class="px-4 py-2.5">Tỷ lệ hoa hồng</th></tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 font-semibold">
+                  <tr><td class="px-4 py-2">Tổng lợi nhuận &lt; 500 triệu</td><td class="px-4 py-2 font-extrabold">1,0%</td></tr>
+                  <tr><td class="px-4 py-2">Tổng lợi nhuận ≥ 500 triệu</td><td class="px-4 py-2 font-extrabold text-brandBlue">1,5%</td></tr>
+                  <tr><td class="px-4 py-2">Tổng lợi nhuận ≥ 2 tỷ</td><td class="px-4 py-2 font-extrabold text-brandBlue">1,8%</td></tr>
+                  <tr><td class="px-4 py-2">Tổng lợi nhuận ≥ 5 tỷ</td><td class="px-4 py-2 font-extrabold text-emerald-600">3,0%</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="text-xs font-bold text-slate-500">Ngày có hiệu lực: 01/12/2025</p>
+          </div>
+        `
+      },
+      accounting: {
+        title: 'CHẾ ĐỘ KẾ TOÁN GEORGIA - DIYI',
+        intro: 'Vị trí Kế toán làm việc Offline tại Georgia thuộc Tập đoàn DIYI. Lương thử việc 45.000.000 VNĐ + 2.000.000 VNĐ (KPI); chuyển chính 50.000.000 VNĐ + 5.000.000 VNĐ (Hiệu suất) + 2.000.000 VNĐ (KPI) + 5.000.000 VNĐ trợ cấp khu vực.',
+        badges: ['Offline tại Georgia', 'Nữ: 18–30 tuổi', 'Ca: 09h00–19h30 (Giờ Georgia)', 'Tháng nghỉ 3 ngày'],
+        html: `
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">I. YÊU CẦU CƠ BẢN</h3>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li>Nữ giới từ <strong>18 - 30 tuổi</strong>, thành thạo vi tính văn phòng, ưu tiên có kinh nghiệm làm qua <strong>Trợ lý tài vụ</strong>.</li>
+              <li>Thành thạo <strong>Excel / Google Sheet</strong>, thành thạo các hàm, tổng hợp dữ liệu, báo cáo, cẩn thận, tỷ mỉ, tư duy logic.</li>
+              <li>Yêu cầu nhanh nhạy, linh hoạt trong tư duy và giải quyết công việc hằng ngày.</li>
+              <li>Cẩn thận, trung thực, chủ động, biết sắp xếp thời gian.</li>
+              <li>Ưu tiên có bằng cấp ngành <strong>Kế toán</strong>.</li>
+              <li>Làm việc theo yêu cầu của cấp trên.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-3">II. MỨC LƯƠNG</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-3">
+              <div class="p-4 rounded-2xl bg-blue-50 border border-blue-100">
+                <p class="text-xs font-extrabold text-brandBlue uppercase">THỬ VIỆC</p>
+                <p class="text-2xl font-extrabold text-slate-900 mt-1">45.000.000 VNĐ</p>
+                <p class="text-xs font-bold text-slate-700 mt-1">+ 2.000.000 VNĐ (KPI)</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200/70">
+                <p class="text-xs font-extrabold text-emerald-700 uppercase">CHUYỂN CHÍNH</p>
+                <p class="text-2xl font-extrabold text-slate-900 mt-1">50.000.000 VNĐ</p>
+                <p class="text-xs font-bold text-slate-700 mt-1">+ 5.000.000 VNĐ (Hiệu suất) + 2.000.000 VNĐ (KPI)</p>
+              </div>
+            </div>
+            <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200/70 font-bold text-slate-800">
+              • Làm Offline tại Georgia: <span class="text-amber-800">+ 5.000.000 VNĐ (Trợ cấp khu vực)</span>.
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">III. THỜI GIAN LÀM VIỆC</h3>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li><strong>8,5 tiếng:</strong> 09h00 – 19h30, nghỉ giữa ca <strong>13h30 – 15h30</strong> (giờ Georgia).</li>
+              <li>Tháng nghỉ <strong>3 ngày</strong>. Nữ được nghỉ thêm <strong>nửa ngày đặc biệt</strong>.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">IV. TRÁCH NHIỆM VÀ YÊU CẦU CÔNG VIỆC</h3>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li>1. Hỗ trợ cho chủ quản tài vụ xử lý nội dung công việc hằng ngày và nghiệp vụ tài vụ, bao gồm kiểm tra bảng lương xem có sai sót gì không, v.v..</li>
+              <li>2. Hỗ trợ giám sát tình hình tài chính của công ty, bao gồm thu nhập, chi tiêu, v.v.</li>
+              <li>3. Thái độ làm việc cẩn thận và nghiêm túc, công việc tài vụ đòi hỏi tính cẩn thận và kiên nhẫn cao.</li>
+              <li>4. Có năng lực quản lý tốt vốn quỹ, kế toán, quản lý ngân sách, quản lý tài sản, thành thạo các phần mềm tin học văn phòng như Word, Excel.</li>
+              <li>5. Có kinh nghiệm làm việc liên quan đến tài chính hoặc kế toán, nắm vững các nguyên lý và quy trình quản lý tài chính.</li>
+              <li>6. Có khả năng phân tích số và giải quyết vấn đề tốt, chú trọng đến chi tiết.</li>
+              <li>7. Có đạo đức nghề nghiệp tốt, có tính thận trọng và thực tế, có tinh thần trách nhiệm cao, có khả năng giao tiếp và phối hợp tốt, có tinh thần làm việc nhóm.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">V. ĐỊA ĐIỂM LÀM VIỆC &amp; HIỆU LỰC</h3>
+            <p class="font-bold text-slate-800">• Địa điểm làm việc: <span class="text-brandBlue">GEORGIA (Offline)</span></p>
+            <p class="text-xs font-extrabold text-brandBlue mt-2">Ngày có hiệu lực: 01/12/2026</p>
+          </div>
+        `
+      }
+    };
+
+    // Chuyển về Trang chủ
+    function switchView(viewName) {
+      const homeView = document.getElementById('home-view');
+      const detailView = document.getElementById('job-detail-view');
+      const navHome = document.getElementById('nav-home');
+      const navCv = document.getElementById('nav-cv');
+
+      if (viewName === 'home') {
+        detailView.classList.add('hidden');
+        homeView.classList.remove('hidden');
+        navHome.classList.add('text-brandBlue', 'border-brandBlue', 'font-bold');
+        navHome.classList.remove('text-slate-600', 'border-transparent');
+        navCv.classList.remove('text-brandBlue', 'border-brandBlue');
+        navCv.classList.add('text-slate-600', 'border-transparent');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    // Nút Xem thêm / Thu gọn danh sách việc làm
+    let isExpandedJobs = false;
+    function toggleExtraJobs() {
+      isExpandedJobs = !isExpandedJobs;
+      document.querySelectorAll('.extra-job').forEach(card => {
+        if (isExpandedJobs) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+      document.getElementById('toggle-more-jobs-text').textContent = isExpandedJobs ? 'Thu gọn' : 'Xem thêm';
+      document.getElementById('toggle-more-jobs-arrow').textContent = isExpandedJobs ? '↑' : '→';
+    }
+
+    // Mở trang bài viết JD chi tiết + Công cụ Tạo CV bên dưới
+    function openJobArticle(jobKey) {
+      const data = jobDatabase[jobKey] || jobDatabase.sale1;
+      document.getElementById('jd-title').textContent = data.title;
+      document.getElementById('jd-intro').textContent = data.intro;
+      document.getElementById('jd-cta-title').textContent = 'Ứng tuyển ' + data.title;
+      document.getElementById('jd-body-content').innerHTML = data.html;
+
+      const badgesContainer = document.getElementById('jd-badges');
+      badgesContainer.innerHTML = '';
+      data.badges.forEach(b => {
+        const span = document.createElement('span');
+        span.className = 'px-3.5 py-2 rounded-xl bg-white border border-slate-200/80 text-slate-800 shadow-2xs';
+        span.textContent = b;
+        badgesContainer.appendChild(span);
+      });
+
+      document.getElementById('f-exp1-role').value = data.title;
+      updateCV();
+
+      document.getElementById('jd-article-wrapper').classList.remove('hidden');
+      document.getElementById('home-view').classList.add('hidden');
+      document.getElementById('job-detail-view').classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Mở thẳng trang Tạo CV khi bấm nút "Tạo CV" trên thanh menu
+    function openCVSectionOnly() {
+      document.getElementById('jd-article-wrapper').classList.add('hidden');
+      document.getElementById('home-view').classList.add('hidden');
+      document.getElementById('job-detail-view').classList.remove('hidden');
+
+      const navHome = document.getElementById('nav-home');
+      const navCv = document.getElementById('nav-cv');
+      navCv.classList.add('text-brandBlue', 'border-brandBlue', 'font-bold');
+      navCv.classList.remove('text-slate-600', 'border-transparent');
+      navHome.classList.remove('text-brandBlue', 'border-brandBlue');
+      navHome.classList.add('text-slate-600', 'border-transparent');
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Tải ảnh chân dung
+    function handleAvatarUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const src = e.target.result;
+        const thumbImg = document.getElementById('thumb-avatar-img');
+        thumbImg.src = src;
+        thumbImg.classList.remove('hidden');
+        document.getElementById('thumb-avatar-icon').classList.add('hidden');
+
+        const cvImg = document.getElementById('cv-photo-out');
+        cvImg.src = src;
+        cvImg.classList.remove('hidden');
+        document.getElementById('cv-photo-placeholder').classList.add('hidden');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    // Đồng bộ dữ liệu thời gian thực từ cột trái sang tờ CV A4
+    function updateCV() {
+      const val = (id, fallback = '-') => {
+        const v = document.getElementById(id).value.trim();
+        return v ? v : fallback;
+      };
+
+      document.getElementById('out-name').textContent = val('f-name', '-').toUpperCase();
+      document.getElementById('out-hr').textContent = 'NHÂN SỰ : ' + val('f-hr', 'BHE NAMQUOC').toUpperCase();
+      document.getElementById('out-dob').textContent = val('f-dob', '-');
+      document.getElementById('out-gender').textContent = document.getElementById('f-gender').value || '-';
+      document.getElementById('out-ethnic').textContent = val('f-ethnic', 'Kinh');
+      document.getElementById('out-address').textContent = val('f-address', '-');
+
+      document.getElementById('out-word').textContent = document.getElementById('f-word').value;
+      document.getElementById('out-excel').textContent = document.getElementById('f-excel').value;
+
+      document.getElementById('out-goal').textContent = val('f-goal', '-');
+      document.getElementById('out-edu-level').textContent = val('f-edu-level', '-');
+      document.getElementById('out-edu-school').textContent = val('f-edu-school', '-');
+
+      document.getElementById('out-exp1-comp').textContent = val('f-exp1-comp', '-');
+      document.getElementById('out-exp1-time').textContent = val('f-exp1-time', '-');
+      document.getElementById('out-exp1-role').textContent = val('f-exp1-role', '-');
+      document.getElementById('out-exp1-desc').textContent = val('f-exp1-desc', '-');
+
+      document.getElementById('out-exp2-comp').textContent = val('f-exp2-comp', '-');
+      document.getElementById('out-exp2-time').textContent = val('f-exp2-time', '-');
+      document.getElementById('out-exp2-role').textContent = val('f-exp2-role', '-');
+      document.getElementById('out-exp2-desc').textContent = val('f-exp2-desc', '-');
+    }
+
+    // Nút Xóa toàn bộ thông tin
+    function resetAllCV() {
+      const textIds = [
+        'f-name', 'f-dob', 'f-address', 'f-edu-level', 'f-edu-school',
+        'f-exp1-time', 'f-exp1-comp', 'f-exp1-role', 'f-exp1-desc',
+        'f-exp2-time', 'f-exp2-comp', 'f-exp2-role', 'f-exp2-desc'
+      ];
+      textIds.forEach(id => { document.getElementById(id).value = ''; });
+
+      document.getElementById('f-hr').value = 'BHE NAMQUOC';
+      document.getElementById('f-gender').value = '-';
+      document.getElementById('f-ethnic').value = 'Kinh';
+      document.getElementById('f-word').value = 'Trung Bình';
+      document.getElementById('f-excel').value = 'Trung Bình';
+      document.getElementById('f-goal').value = `- Mong muốn làm trong môi trường chuyên nghiệp và bình đẳng.\n- Hoàn thành công việc và chỉ tiêu của công ty.\n- Muốn gắn bó lâu dài với công ty.\n- Có thu nhập ổn định.`;
+
+      document.getElementById('f-photo').value = '';
+      document.getElementById('thumb-avatar-img').src = '';
+      document.getElementById('thumb-avatar-img').classList.add('hidden');
+      document.getElementById('thumb-avatar-icon').classList.remove('hidden');
+
+      document.getElementById('cv-photo-out').src = '';
+      document.getElementById('cv-photo-out').classList.add('hidden');
+      document.getElementById('cv-photo-placeholder').classList.remove('hidden');
+
+      updateCV();
+      document.getElementById('left-form-scroll').scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Nút Xem trước PDF phóng to
+    function openPDFPreviewModal() {
+      const modal = document.getElementById('pdf-preview-modal');
+      const body = document.getElementById('pdf-modal-body');
+      const clone = document.getElementById('cv-a4-paper').cloneNode(true);
+      clone.removeAttribute('id');
+      body.innerHTML = '';
+      body.appendChild(clone);
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closePDFPreviewModal() {
+      const modal = document.getElementById('pdf-preview-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+  </script>
+</body>
+</html><script async src="/.netlify/scripts/ar" data-netlify-deploy-id="6b17c5579d0c2b712c7db704" data-netlify-site-id="18d2e00e-5ea5-4223-a36e-3f229b87f66b" data-agent-runner-id="6b17c445c05e21bd4b8fd4ec"></script>
